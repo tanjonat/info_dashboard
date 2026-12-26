@@ -1,0 +1,226 @@
+{
+ "id": "headlines-world",
+ "title": "Headlines · U.S. & World",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "787a9f02bd38",
+ "attempted": "2026-12-26T08:35:26Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:35:26Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "CNN",
+    "items": [
+     {
+      "title": "- CNN",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVNXMkpDZ1QxaGZXdTIzc1EtRUU5d084NjJZNjcwdk9Sd210T0Ffd2E2RXpBNmp3dHI3VU0yRlNyNzRqT3Y4RXc5ZFdwdGZ0S1d0SzU5RHFtWkc0b3MzUWt5a1Bxd3dmeXRkaTRZYkswWHltZVNOUkdock9UbnN6OG9SX0FLVVRUREV0OE1weHY4T0k?oc=5",
+      "source": "CNN",
+      "date": "2026-12-26T06:08:17Z"
+     },
+     {
+      "title": "Don’t wait for your feet to keep up. Here are 6 insoles to support you and your 2027 goals",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeFV1VVRleTdWODYyazlBMlduNXpIUld1VXlsVTdXSHdlc1htREN2LUloNEY0bHRCZFF2a1pVQ0lrZ1MwOG0yU01PdFN3OTE1b0h4MTBOS2ZBYWhndERqS0U3NFcwekh6WHdZckR6U3JrMnVHTHM2NnFtb1p1VjZVaWxSejU1ZVVMdFZEbmlSOWhXUE1fMndobVZNbVdhVDVRdUp1bVdFU3Zrc0l6cHR0UVozSUNGR2Jo?oc=5",
+      "source": "CNN",
+      "date": "2026-12-26T05:59:46Z"
+     },
+     {
+      "title": "symbol__ Stock Quote Price and Forecast",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ya1FEOEhjcjktT0d3ZjQteGt3elJxb3VmOF9mYUlWLXRXRDNEX3l6dXlyMHJkTzExOW85Q0RoeDhpVndiY0dZVWxBUkJWRFR5UFVDbUxobnhvMFU?oc=5",
+      "source": "CNN",
+      "date": "2026-12-26T05:09:37Z"
+     },
+     {
+      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
+      "source": "CNN",
+      "date": "2026-12-26T05:05:44Z"
+     },
+     {
+      "title": "It’s getting crowded for humans and wildlife. These communities are learning to be better neighbors",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYktYdDlVV1ROaHVPRXZPWTNMXzFmaU5yZlVMWUw1Wm01T1BYT3lCT1p1Q0JKTElwSkJyZXU5ZjVFZFpjRlhhNkNvRXR5WkVnbTBma3ExcGhLT3psYUVfM0lmMmJ0UGZnOENnd1laajRlTHozOW1VcVZPSVFZZGRPSF9scHBJakpQN1VOOVhzZw?oc=5",
+      "source": "CNN",
+      "date": "2026-12-26T05:01:22Z"
+     }
+    ]
+   },
+   {
+    "label": "Wall Street Journal",
+    "items": [
+     {
+      "title": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkgzMzRRVzlyWVI2LUZqZ2NoXy16QW94Rkl2SHkxZm9ib3Q5TFEzV2NBdjlsbDZNSnRfWEFZQ3laVjBOUHAzaDFPdXJKbUl2QVZneUlIWkNQVE1yYXBBbFZySEhJelJiOEcxUGt1NGhmMzhjZzIxbGhCSl82Uzl5R0cyTTJ4alN5ekR6ZlBjNTlSTzBVVFRqVzVzSENYTUZxZEtHVWtFcjJIRFotd2ZQQlRVTC1CUnMtMURNRWhjTGhWSEc4Y2s0?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-26T08:01:41Z"
+     },
+     {
+      "title": "Science Fiction & Fantasy: ‘The Faith of Beasts’ by James S.A. Corey",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkVsR3NudkJ3dUx1LWNETkNCekprcG9RYU5na0k1ZTR2ZzNXZVdnem9aN05vSFlJMFZseHZkalVUcFAwM2F2SGVPQVlzZi1NM0NCV1FXajRoc2RnU0YwcE5LVk96RE02VUx5QUFTOGJpMzZuTUtXeVg1YjExOXRfT3hZeW1pWW1kQTBmTjRaajFWSWxwQzFyZ2VEa3JOdDZCOWN0WjBsQy1aQlVHaWtJ?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-26T06:21:16Z"
+     },
+     {
+      "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFdubzlxWW1CZnNRMW50eW54WFNFRzYyaXVnVl9lTDhEbldySWtMclZ6YkhKWUpLcldjamtuQVNldVFkdzFmUm1pakRlM01mRzRvdDZpOHAwSVc2d3I3WG9HeWZMOTVoZmhIN2ZuUlY0TXA3VE42bFlPUmpUUzRJblFmZm4zZGl4QS1ZaWVYQWVmelZjaWVZRWxmLUNwVkx0ajJjTFpwZnQ4TUJiOXc?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-26T06:19:48Z"
+     },
+     {
+      "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-26T06:07:17Z"
+     },
+     {
+      "title": "S&P GSCI Index Spot",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3o1WjFZYnotRFpXZFJHcWRTUEZOMW5mSTdKQnlPUmVQYmdmX1NlLUgtMWw1LTMzcW1NVkREdl9Qd2k0SWRhdDJSS2FqTm9TMXhuSGtYUllIVkR3YTFScFRacHRNWVVNbTUxRTZGMHhJdkJtQWRrV2drR1BrbDJJNnR4WnNIWl9ROTM0SFkxVmY?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-26T05:51:05Z"
+     }
+    ]
+   },
+   {
+    "label": "Fox News",
+    "items": [
+     {
+      "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+      "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
+      "source": "Fox News",
+      "date": "2026-12-26T07:30:24Z"
+     },
+     {
+      "title": "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
+      "url": "https://www.foxnews.com/outkick-sports/seahawks-verge-playoff-spot-beating-division-rival-rams",
+      "source": "Fox News",
+      "date": "2026-12-26T04:39:19Z"
+     },
+     {
+      "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+      "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+      "source": "Fox News",
+      "date": "2026-12-26T04:11:58Z"
+     },
+     {
+      "title": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
+      "url": "https://www.foxnews.com/outkick-sports/bills-quarterback-josh-allen-reveals-nfl-coach-year-endorsement",
+      "source": "Fox News",
+      "date": "2026-12-26T03:10:07Z"
+     },
+     {
+      "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
+      "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
+      "source": "Fox News",
+      "date": "2026-12-26T02:59:16Z"
+     }
+    ]
+   },
+   {
+    "label": "New York Times",
+    "items": [
+     {
+      "title": "Photos: Christmas Celebrations Around the World",
+      "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+      "source": "NYT",
+      "date": "2026-12-26T08:04:20Z"
+     },
+     {
+      "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+      "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "source": "NYT",
+      "date": "2026-12-26T04:12:17Z"
+     },
+     {
+      "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "source": "NYT",
+      "date": "2026-12-26T02:52:16Z"
+     },
+     {
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "source": "NYT",
+      "date": "2026-12-25T22:56:26Z"
+     },
+     {
+      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "source": "NYT",
+      "date": "2026-12-25T21:05:57Z"
+     }
+    ]
+   },
+   {
+    "label": "Reuters",
+    "items": [
+     {
+      "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-26T07:46:24Z"
+     },
+     {
+      "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-26T07:25:15Z"
+     },
+     {
+      "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-26T07:22:14Z"
+     },
+     {
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-26T07:06:23Z"
+     },
+     {
+      "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDctakMxVVZXVzNScU1hb1ZQTkJ6Tk1vcFhvV2d4OHVpRFBDZ2tDNW12Uk8za1VnUFJBdExqUnpjakRhY0U1MXFHeG44TkIyN0JBZnRDc0NLal9xV0c2dWl2Zl9NOUlodk1UX0poMWFLUGlJcE5YTHRSTGFQMm14YnhFdHZSOXVCN2UxcGYyVzVCazVvVkp6MmlLaDdVZkVnTUE?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-26T06:42:41Z"
+     }
+    ]
+   },
+   {
+    "label": "BBC",
+    "items": [
+     {
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T08:28:00Z"
+     },
+     {
+      "title": "Watch: Thousands gather on beaches for Christmas Day swims",
+      "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T08:09:46Z"
+     },
+     {
+      "title": "Man arrested on suspicion of Christmas Day murder",
+      "url": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T08:08:05Z"
+     },
+     {
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T07:54:39Z"
+     },
+     {
+      "title": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+      "url": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2026-12-26T07:43:55Z"
+     }
+    ]
+   }
+  ]
+ }
+}

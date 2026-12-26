@@ -1,0 +1,84 @@
+{
+ "id": "key-dates",
+ "title": "Key Dates",
+ "type": "calendar",
+ "view": "calendar",
+ "config_hash": "895b161a4a6a",
+ "attempted": "2026-12-26T08:33:44Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:33:44Z",
+ "error": null,
+ "warnings": [
+  "BEA schedule: BEA schedule page had no releases (layout changed?)",
+  "INTC earnings date: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+ ],
+ "data": {
+  "as_of": "2026-12-26",
+  "horizon_days": 90,
+  "events": [
+   {
+    "date": "2027-01-01",
+    "end": null,
+    "time": null,
+    "title": "Markets closed · New Year's Day",
+    "category": "Market",
+    "url": null,
+    "note": null
+   },
+   {
+    "date": "2027-01-18",
+    "end": null,
+    "time": null,
+    "title": "Markets closed · Martin Luther King Jr. Day",
+    "category": "Market",
+    "url": null,
+    "note": null
+   },
+   {
+    "date": "2027-01-26",
+    "end": "2027-01-27",
+    "time": "2:00 PM ET (decision)",
+    "title": "FOMC meeting · rate decision",
+    "category": "Fed",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "note": "Decision Jan 27"
+   },
+   {
+    "date": "2027-01-28",
+    "end": null,
+    "time": null,
+    "title": "INTC earnings",
+    "category": "Earnings",
+    "url": "https://www.nasdaq.com/market-activity/stocks/intc/earnings",
+    "note": "expected"
+   },
+   {
+    "date": "2027-02-15",
+    "end": null,
+    "time": null,
+    "title": "Markets closed · Presidents' Day",
+    "category": "Market",
+    "url": null,
+    "note": null
+   },
+   {
+    "date": "2027-03-16",
+    "end": "2027-03-17",
+    "time": "2:00 PM ET (decision)",
+    "title": "FOMC meeting · rate decision + economic projections",
+    "category": "Fed",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "note": "Decision Mar 17"
+   },
+   {
+    "date": "2027-03-26",
+    "end": null,
+    "time": null,
+    "title": "Markets closed · Good Friday",
+    "category": "Market",
+    "url": null,
+    "note": null
+   }
+  ]
+ }
+}

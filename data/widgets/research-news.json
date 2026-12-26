@@ -1,0 +1,196 @@
+{
+ "id": "research-news",
+ "title": "Research News · Nature, Science, IEEE & more",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "ea68e645ed49",
+ "attempted": "2026-12-26T08:35:44Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:35:44Z",
+ "error": null,
+ "warnings": [
+  "https://www.nature.com/nature.rss: HTTP 503 from https://www.nature.com/nature.rss",
+  "https://www.nature.com/natelectron.rss: HTTP 503 from https://www.nature.com/natelectron.rss"
+ ],
+ "data": {
+  "groups": [
+   {
+    "label": "Nature",
+    "items": [
+     {
+      "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+      "url": "https://www.nature.com/articles/d41586-026-03924-0",
+      "source": "Nature",
+      "date": "2026-12-23T00:00:00Z"
+     },
+     {
+      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "url": "https://www.nature.com/articles/s41586-026-11569-2",
+      "source": "Nature",
+      "date": "2026-12-23T00:00:00Z"
+     },
+     {
+      "title": "Defective human somitogenesis in the absence of HOX genes",
+      "url": "https://www.nature.com/articles/s41586-026-11564-7",
+      "source": "Nature",
+      "date": "2026-12-23T00:00:00Z"
+     },
+     {
+      "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "url": "https://www.nature.com/articles/d41586-026-03609-8",
+      "source": "Nature",
+      "date": "2026-12-23T00:00:00Z"
+     },
+     {
+      "title": "Robotic telesurgery brings surgical expertise across continents",
+      "url": "https://www.nature.com/articles/d41586-026-03946-8",
+      "source": "Nature",
+      "date": "2026-12-23T00:00:00Z"
+     }
+    ],
+    "stale": true
+   },
+   {
+    "label": "Science",
+    "items": [
+     {
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+      "source": "Science",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+      "source": "Science",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+      "source": "Science",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "Zero-shot de novo design of a metalloenzyme",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R",
+      "source": "Science",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R",
+      "source": "Science",
+      "date": "2026-12-24T08:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "IEEE Spectrum",
+    "items": [
+     {
+      "title": "IEEE Commemorates 150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-24T19:00:03Z"
+     },
+     {
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-24T14:00:03Z"
+     },
+     {
+      "title": "Guarding the Planet from Solar Storms",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-23T14:00:01Z"
+     },
+     {
+      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-23T12:17:45Z"
+     },
+     {
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-22T14:00:01Z"
+     }
+    ]
+   },
+   {
+    "label": "Nature Electronics",
+    "items": [
+     {
+      "title": "Industry and academia report",
+      "url": "https://www.nature.com/articles/s41928-026-01769-z",
+      "source": "Nature Electronics",
+      "date": "2026-12-21T00:00:00Z"
+     },
+     {
+      "title": "A fully integrated memristor compute-in-memory for parallel retrieval augmentation in large language models",
+      "url": "https://www.nature.com/articles/s41928-026-01763-5",
+      "source": "Nature Electronics",
+      "date": "2026-12-21T00:00:00Z"
+     },
+     {
+      "title": "A unified memory framework to break the entropy wall in probabilistic trustworthy artificial intelligence",
+      "url": "https://www.nature.com/articles/s41928-026-01741-x",
+      "source": "Nature Electronics",
+      "date": "2026-12-21T00:00:00Z"
+     },
+     {
+      "title": "An automated transfer platform for two-dimensional device integration",
+      "url": "https://www.nature.com/articles/s41928-026-01749-3",
+      "source": "Nature Electronics",
+      "date": "2026-12-17T00:00:00Z"
+     },
+     {
+      "title": "A multi-core silicon Ising machine to tackle hard optimization problems",
+      "url": "https://www.nature.com/articles/s41928-026-01755-5",
+      "source": "Nature Electronics",
+      "date": "2026-12-17T00:00:00Z"
+     }
+    ],
+    "stale": true
+   },
+   {
+    "label": "Cell & PNAS",
+    "items": [
+     {
+      "title": "Architectures of genetic therapy: Innovation in epilepsy",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-24T00:00:00Z"
+     },
+     {
+      "title": "A vitamin checkpoint for antitumor CD8+ T cells",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-24T00:00:00Z"
+     },
+     {
+      "title": "Inducing cancer ferroptosis with chemical probes in vivo",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-24T00:00:00Z"
+     },
+     {
+      "title": "The gut microbiome: A window to the cancer-bearing host",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-24T00:00:00Z"
+     },
+     {
+      "title": "A scent of safety in numbers",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes",
+      "source": "Cell",
+      "date": "2026-12-24T00:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

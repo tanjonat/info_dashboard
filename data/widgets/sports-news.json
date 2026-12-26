@@ -1,0 +1,144 @@
+{
+ "id": "sports-news",
+ "title": "Sports · Game Results",
+ "type": "espn_news",
+ "view": "list",
+ "config_hash": "170a4d8a1c95",
+ "attempted": "2026-12-26T08:35:31Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:35:31Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "NFL",
+    "items": [
+     {
+      "title": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873142",
+      "source": "ESPN",
+      "date": "2026-12-26T07:53:41Z"
+     },
+     {
+      "title": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873143",
+      "source": "ESPN",
+      "date": "2026-12-26T06:08:41Z"
+     },
+     {
+      "title": "Swift scores 2 TDs as the Bears beat the Packers 21-19 to clinch playoff spot",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873141",
+      "source": "ESPN",
+      "date": "2026-12-26T01:02:32Z"
+     }
+    ]
+   },
+   {
+    "label": "NBA",
+    "items": [
+     {
+      "title": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+      "url": "https://www.espn.com/nba/recap?gameId=401909101",
+      "source": "ESPN",
+      "date": "2026-12-26T06:15:33Z"
+     },
+     {
+      "title": "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain",
+      "url": "https://www.espn.com/nba/recap?gameId=401909100",
+      "source": "ESPN",
+      "date": "2026-12-26T03:51:32Z"
+     },
+     {
+      "title": "LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return",
+      "url": "https://www.espn.com/nba/recap?gameId=401909099",
+      "source": "ESPN",
+      "date": "2026-12-26T00:52:32Z"
+     },
+     {
+      "title": "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams",
+      "url": "https://www.espn.com/nba/recap?gameId=401909098",
+      "source": "ESPN",
+      "date": "2026-12-25T22:22:32Z"
+     },
+     {
+      "title": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
+      "url": "https://www.espn.com/nba/recap?gameId=401909097",
+      "source": "ESPN",
+      "date": "2026-12-25T20:02:34Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Football",
+    "items": [
+     {
+      "title": "Landon Sims has 3 total TDs, Wyoming beats New Mexico 34-26, wins New Mexico Bowl",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874415",
+      "source": "ESPN",
+      "date": "2026-12-24T23:00:33Z"
+     },
+     {
+      "title": "No. 25 New Mexico beats Liberty 34-20 in Frisco Bowl for school-record 12th victory",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874414",
+      "source": "ESPN",
+      "date": "2026-12-24T15:54:47Z"
+     },
+     {
+      "title": "Micah Ford scores 3 TDs, Stanford routs Oregon State 50-35 in revived Poinsettia Bowl",
+      "url": "https://www.espn.com/ncf/recap?gameId=401915245",
+      "source": "ESPN",
+      "date": "2026-12-24T05:28:33Z"
+     },
+     {
+      "title": "Evan Medders directs Air Force to 31-7 win over UTSA in Armed Forces Bowl",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874413",
+      "source": "ESPN",
+      "date": "2026-12-24T02:06:33Z"
+     },
+     {
+      "title": "Lunch Winfield accounts for 3 TDs, Louisiana-Lafayette tops Jacksonville State in New Orleans Bowl",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874412",
+      "source": "ESPN",
+      "date": "2026-12-23T22:46:32Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Basketball",
+    "items": [
+     {
+      "title": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
+      "url": "https://www.espn.com/ncb/recap?gameId=401920577",
+      "source": "ESPN",
+      "date": "2026-12-24T03:45:34Z"
+     },
+     {
+      "title": "Paulius Marauskas has 20 points and 10 rebounds for Arizona State in 72-60 win over Idaho",
+      "url": "https://www.espn.com/ncb/recap?gameId=401921738",
+      "source": "ESPN",
+      "date": "2026-12-24T03:14:32Z"
+     },
+     {
+      "title": "Cochran scores 23, Santa Clara defeats Oregon State 100-85 at the Capistrano Invitational",
+      "url": "https://www.espn.com/ncb/recap?gameId=401917589",
+      "source": "ESPN",
+      "date": "2026-12-24T02:32:32Z"
+     },
+     {
+      "title": "Derkack 's 19 help Dayton beat SE Louisiana 71-54",
+      "url": "https://www.espn.com/ncb/recap?gameId=401911194",
+      "source": "ESPN",
+      "date": "2026-12-24T02:12:35Z"
+     },
+     {
+      "title": "Minessale scores 25 as Marquette knocks off Butler 80-77",
+      "url": "https://www.espn.com/ncb/recap?gameId=401920576",
+      "source": "ESPN",
+      "date": "2026-12-24T01:59:32Z"
+     }
+    ]
+   }
+  ]
+ }
+}

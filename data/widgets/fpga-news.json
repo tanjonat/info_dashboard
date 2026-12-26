@@ -1,0 +1,81 @@
+{
+ "id": "fpga-news",
+ "title": "FPGA / ASIC Industry News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "1e3beee5f17d",
+ "attempted": "2026-12-26T08:35:58Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:35:58Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Custom ASIC Chips Projected to Overtake GPUs in Global AI Shipments",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0hQRGhiLUk2X2dNMHZlcFVJbmdjVkZNeUVCc0loYUMyU2hVT0pseDVDQzVrZW5yLWt3ZXY5YWpubGF0cF85MWQ5SG1UWk1jcG5tODFlTF9WTXhaMEZsWU4zQmdyWXdWaEQ3NjZyQXBvenFIR1E5ZUg5Ykw3dVlVNm9zeDlwSUZk?oc=5",
+      "source": "Technetbook",
+      "date": "2026-12-26T02:14:00Z"
+     },
+     {
+      "title": "AI Inference Is Reshaping the Chip Landscape: Mizuho Sees ASIC Shipments Overtaking GPUs Next Year, With Broadcom the Biggest Winner",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYmpLTnZlTV9wMlNrLUtfWDlTdjc3ODZhcDNnLWQ0MS11RjM3WE1xZXlrdVJWSVpmX19qcXhJa3FLV0RjQTZwbEo2RUY3a3RUMkltalFBc20xOXh5RWxWUTZJTEZQa0NZbDN0UGptRGxYYWM3UzNTdnZVel96QUhCci1JVjN5ZnduTTlrTGRvcTk4aVU3TTJEektpMjY0Unkyb3FBdVpUUVZsTkJIeF9RektwNDRmVDNnR2VwU3JHY0xMRE95RnlvZi1Pcms4MVQxd2hqVmtfUUVydW8yQmpkTXlOc1hGUWloVVhzYjFTbGNyOEkzZy1ROVJnXzN4ZTFlVnVTdkNZRkVBTndEMllhX3Q3bm4wTlU?oc=5",
+      "source": "WEEX",
+      "date": "2026-12-25T18:49:48Z"
+     },
+     {
+      "title": "AI Inference Shifts to Custom Chips: Mizuho Expects ASIC Shipments to Surpass GPUs for First Time in 2027, With Broadcom the Biggest Winner",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQmp3bC1fUjR1eHZNOHhORlhLWXBFR0llZHdrMjJTUjZ5WGNRUXM0T29JT3k0azdVdVZqeWtPRVljREpab2w2Y3E1U0RWU0FfX29SYkxhODdZaER0VXFha2c5TVdSbEFmS3BiRXBXbE13OXY0dXc?oc=5",
+      "source": "BigGo Finance",
+      "date": "2026-12-25T18:25:00Z"
+     },
+     {
+      "title": "TrendForce: Three DRAM Makers Expand HBM Capacity; Samsung Could Lead Revenue in 2027",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjNEdGgzek5EUWs2aEJSWEc5THA3TnVaZVdwaDhFcGRid2gtallYdzFGTW1NSVlEWGZ1Vm1kb0hvYnhWcWtfUHd2ZmlYdXlhMGRuMUswa3dTUkhSX183ZmxlYnhsQ2pSa2loeXdlQ2NxSGp2aG1XbUg3Q18xWkdEdDhhM052Q0h5ZHYtZldpUk80WVYwRVZQT0dqdHJfY01tZWdFYzh1c2t6bnJGMHdQSHB6bzJlWlR5MHNnSEN2Sk5sa25wNWhZLV9jTExaVnpSM3pVSHlfamFVX3FIOFpZ?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-25T07:28:00Z"
+     },
+     {
+      "title": "MiniMax says M4 helped design a 55nm AI chip with Chinese EDA tools",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhVbjN0V0pBa1l6RGdBaGp4SWRRNGNvTFJOQUYzdTY0Ty1EaURxTWxFbUxVcDFFQlZKZzdzaWg2dzZMdzFTcVNua2RnR0ZDS29VN09hUlRtSEVHaWdwMW94Nk9idkJGUV9EaUNLMVI3aFZpNVZZUWExc0c1eG41U0I0ajZ1NGlDR0FFRndNRmQ1UQ?oc=5",
+      "source": "MLQ.ai",
+      "date": "2026-12-25T06:19:22Z"
+     },
+     {
+      "title": "ASIC Chip Market to Reach US$ 31.27 Billion by 2034 at 7.1%",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPWjRzTjRQUVlRei14eWh2MTlkYlJTd0k4dGRIc1E0eGtMeVNSOWxOMXV4ZWRRRWJLQ0gxdWpadVlud2xpcjJIbmJTdlViVGVQcTgxMnBfc0NvbDhadXFNbVFkdGdTcmNHOWVOLXRtQzhMcWR3ZTAwUmdKTUFqTTdMV3E1YVllWS1EN1hzbzRmQk1iSmpfWUdMQXVLTjlKcWZnQ3hpRG5MRGhKZUluc0wyXzBrVzdIM2NjcF9EcjFaUnpKZVM5Yk0xWlNLMmd4T2ZBS2xGaFl6X19YOHBnY08xTk0yLUxVd2xpOENRdV9LNkgzX1k1MHB6Z1BtVGE0Sk5NWHVKMWpkNjBiUHlmMmN3N3Y5aVJ2clVhZjVlRGQ2X0RpZlFLWHgxRjNnekhGaGFIanJuc2VzWGwzbmQ1WUlxVGFnTmdycXBWMTZMTlU5NGhTbUVp?oc=5",
+      "source": "GlobeNewswire",
+      "date": "2026-12-24T13:43:14Z"
+     },
+     {
+      "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXOFNGQ1p4NnAtdHIxbzhZbGJiX0RmaDZnVzhhcDFYSkUtMmsyUUdJcmUwRXZMOE5PTURTSjJtaGt2VmNueUlMSVV3bHBHV1Zua2o2RUJR?oc=5",
+      "source": "Phoronix",
+      "date": "2026-12-24T01:43:00Z"
+     },
+     {
+      "title": "ModRetro is Making 2027 The Year of Native Resolution GBA and More",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHAwcUlBNUIxZU1KUDFzUExkRmR2Wk9vY0o2Z09FZDBEeWVqT0ZvN0ZRYnFKSi1kUVVHdFdtOVFSbjRWeENMZDJXZjYzYzA4M2VEMkFGN3JSTmg0OGJ1enpmQlZ4NW11c0FSWVY1UzBQU1Uyd1B6SkxtNDI0ZXItOGdIMkd2R1Zac3BXZUtfY3ltU3JNUmU4Vg?oc=5",
+      "source": "Retro Handhelds",
+      "date": "2026-12-23T17:17:23Z"
+     },
+     {
+      "title": "TechInsights Teardown: Lidar tech packs more range for $7,218",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclM2QXduSVNHSVhvRy15UWZuSU9lQURERmZrajZVbEpyWktENU9rMWtxUi15dDk1TDhEd0FtX2JyT1A0U2l5NHJmYUEwYnZQTnFRb2hieFR1S1RpRlRQdEpnc0NZVGhpcXphWHd0dENTcjR0STJ3MHNqOXp3SzJhZzlmbUM4eTFid1lZZFNBSUdSSTF6VDZCM0tTV2RPZkI1QzNEQ1ZGQkEzdGN3SG11UA?oc=5",
+      "source": "Electronics360",
+      "date": "2026-12-23T16:49:00Z"
+     },
+     {
+      "title": "Should You Buy FormFactor Stock After a 47% Decline in Six Months?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHkwN1RhVjlpdTJwa0w3UjRLa1pYWER5RzNnUkRjNkl6MUlNeG84WVJLR05YT2NuNC1qOTQ0M1FrNXNPQldORE1za0xGREF0OHZ4TFRza25wNnpVRnp2QWlCNjdzdHR5OXJaUFNoOVBvR3YxeVpsdmltWHRpNTlDRDBqRnA1ai1sS0Z2QWJwNW1sdGVZbFV0ZXNOYklVWl9uR3JRQUhFTTNlM3I4NTNwRGRyeFJlb3BkNzlBTg?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-23T15:40:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

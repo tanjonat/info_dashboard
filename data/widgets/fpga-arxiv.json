@@ -1,0 +1,91 @@
+{
+ "id": "fpga-arxiv",
+ "title": "FPGA / ASIC Preprints · arXiv",
+ "type": "arxiv",
+ "view": "list",
+ "config_hash": "0582f65419a0",
+ "attempted": "2026-12-26T08:35:58Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:35:58Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Minimum Central Twiddle Dictionaries for Vector and Streaming NTTs",
+      "url": "https://arxiv.org/abs/2612.40350v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-24T05:26:44Z",
+      "meta": "Yunjie Li, Jianfei Wang, Chen Yang"
+     },
+     {
+      "title": "Faithful Single-Precision Floating-Point Tangent for FPGAs",
+      "url": "https://arxiv.org/abs/2612.39113v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-23T13:47:27Z",
+      "meta": "Martin Langhammer, Bogdan Pasca"
+     },
+     {
+      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "url": "https://arxiv.org/abs/2612.38845v1",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-23T11:10:40Z",
+      "meta": "Ting Liu"
+     },
+     {
+      "title": "Matrix Multiplier Unit Based on LUTRAM Memory-Distributed Systolic Arrays on FPGAs",
+      "url": "https://arxiv.org/abs/2612.33878v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-21T02:48:19Z",
+      "meta": "Jhon Gaitán Aguilar, Paulo C. Cordero Villalobos, Fabián A. Picado García et al."
+     },
+     {
+      "title": "MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs",
+      "url": "https://arxiv.org/abs/2612.33574v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-20T19:05:09Z",
+      "meta": "Nicolas Rakela, Man Shi, Chloe Wong et al."
+     },
+     {
+      "title": "Survey of AI and Security in FPGA-Enabled Systems: Instrument, Hosted Asset, and Guardian",
+      "url": "https://arxiv.org/abs/2612.32922v1",
+      "source": "arXiv cs.CR",
+      "date": "2026-12-20T06:11:47Z",
+      "meta": "Zuxiong Tan, Avesta Sasan"
+     },
+     {
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.29673v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-17T21:10:36Z",
+      "meta": "Alosh Denny, Poojith Devan, Karthik Prakash"
+     },
+     {
+      "title": "BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet",
+      "url": "https://arxiv.org/abs/2612.27978v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-17T05:58:47Z",
+      "meta": "Jiayi Wang, Minghan Jiang, Chenyu Ni et al."
+     },
+     {
+      "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
+      "url": "https://arxiv.org/abs/2612.25365v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-15T19:14:34Z",
+      "meta": "David Aledo, Sergio Martinez-Arribas, Pablo Prieto et al."
+     },
+     {
+      "title": "ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation",
+      "url": "https://arxiv.org/abs/2612.24685v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-15T15:33:41Z",
+      "meta": "Haihang Xia, Xuecheng Wang, Xinyu Zhao et al."
+     }
+    ]
+   }
+  ]
+ }
+}

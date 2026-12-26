@@ -1,0 +1,81 @@
+{
+ "id": "intel-news",
+ "title": "Intel Stock News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "6c2a1ac6c5ed",
+ "attempted": "2026-12-26T08:35:26Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:35:26Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Intel Corporation Stock 12‑Month Price Target Cut to $84.69, Implies 48% Upside",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR3dkNWZ3U2JrLVU4QTdtYmsyRVd2YzhaeHpsSWhtUVhEU0Z1MUg2YXMwWVUxT0R5eW5TX0xhU18tU2JCNGNsdXJFZGtqY2NJTnV3T3hBWHpra2s3aWJOMEV3LWY3S1p0RUZvUkdTY0RZV1dJQkF0SFZxQVZiVWM5YVhjOUU2b0dFczY5N1cxNVdVbWR5YXljS3RTTW5TX3B1bzBKM1VSWjJldXZsRDljWGlFa1ZPNUVpTlRvTlBydXdVQThtWmJYc2JGNEdDTGNpS2pjSg?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-26T07:20:00Z"
+     },
+     {
+      "title": "Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027?",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMkNzUkVESTV2RlZHaHA4YjIxWGJ6VV9LMGdFOTBPQzNVT05DWHpjbkNXVjdYUnFNXzRyNFh6U3pjNjhFU0hZbkJLbVVrZDVDMHVUcmZZOFdhek1fTTdqb1JxcUJiUFhWVkR5aWFWWGNJTUx4Q0JFekRCczhaX1EzSFotTHlMSmNJX2NWZ2dubTR4NF9FVTdELWZCSDg3MnpLU0lLb3dobVdwZGlkWnBhLW9iZml6Q0tPMGZhTGMwX0VXTURXS2x1eE13dEhPdWlLUnlCODhNY0E1NUFvUzAzS0tTNkotNmVTSElCNk1ON0JQdGZtVWNqV2VB?oc=5",
+      "source": "24/7 Wall St.",
+      "date": "2026-12-25T15:05:00Z"
+     },
+     {
+      "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTUw1M1BFaFR4aVFTcGU4bUlScXNPMTNTN2RYOU54b0xLdzVFUGV5U0pxdXpmNmdQZ2NPMW5GV1JKSWtQeE80WDFINmk4UTFhOURaeFNXeUFpaWxXV3MtVS1QZ2VuY2NhclBBWFhxd2pOS25Qdk5sajJua2J1bEt6MlJlN0diakwycFJtVXZiYjhNN1BuRGhzMmF5Y083aDJLY2pNb2d5X09rVEMxUmwzQkd5bTdWczFDaExUS2o1cVp2cUtLSTVGR1pYMXZFRGJNRG1YcGlpUXc1dW5fNWpzVXgtbVRkallqZ2FGalBmN2xpR2tyX1lCMV95bVRtTGc3WXc?oc=5",
+      "source": "The Globe and Mail",
+      "date": "2026-12-25T14:09:08Z"
+     },
+     {
+      "title": "Intel Corporation (NASDAQ: INTC) Investors: Bronstein,",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeHRCb256TFVhYXFNckwzNmFiejNtTzhvQ0oyWTdEQjFSOEZEY3FVa0hwdmtPT0lqQVVrODVEY3RyaVQ4TC1PZWF6bmZxTnlBMklxc04xT0dSV1JGNnk5QXAtdDlDaG1tVWJza1R0WF9ULU96N2hDSXh0UmVJdTZ1Mk1rQU5TVmJjS1NENHg3Q3dBNE9WVzNlb05mSHF5QkVZTFRKcjBSam1uS01aSEtJYkNreVRzeElFSkdyMXJHUmZwR3d1aWVZTmI3bl9SSmNxVV90a0hCc0lBMURKTjB4QkJfWV9kT0lKbnNneHo1dVJPVGt4c0hJcEtMVlpXd0JVWXozNURkMkVJX3MyYUdfTzgxNC1JRER3NHktWnNqUUppUndEalV5RjRhQ0dScW9yVVE?oc=5",
+      "source": "GlobeNewswire",
+      "date": "2026-12-25T11:45:00Z"
+     },
+     {
+      "title": "How Could Intel (INTC) Handle New China AI Chip Export Limits?",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObm1Hd0tWLWlFNWFpVVJCT3ZsZ3N6OVBwTFlUbk4wa0NIQjB2RXlHVVI4Nl9IemhheXlycnUtSWNDa3AxQUdCcEZJVjB5MkJMN25XUFN6VmdYU0RyYTY0MVROMEJVVGtLZU5KLUczZFJhN3lVZFJ6SG5YNFNxVy1xRXVxQlNrNUwwMEF1RHJNVVo2NzFPc0R4aU41bTY1T3hrSTNicnNtbldfXzZkQlV3QUNuWDc1SGluV21CczBRaGRtRzVsZHpKTNIBzgFBVV95cUxNam5JU0hON1FnMkprQjNWN0FYTHFzOERaYjQ1MGNoNWstcjVZazZjcC03anZCdE9Mc1ExUURwa3ZjMlVZSGhZaXc1dnlqVlA3bHotWHZsV0VxR0JDTjNwelo3dEI5RmV4bkVFQmNoTWFsS3RwOUVsMHVHRlhIQ0xhclhucmhCOHRCNWpycDRHbHhVYVhFYUtnNmhUdXhjU3pzSGF0ekx0TlJwRFYtU2VUejJidEdoemNPSTFQbkZNdUZVM3pBYzdHUVg5QkhTZw?oc=5",
+      "source": "Simply Wall St",
+      "date": "2026-12-25T03:11:33Z"
+     },
+     {
+      "title": "Intel Corporation Market Cap – NASDAQ:INTC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1icDJSeUhET2w0V00wREhYMmdYc1lqdXI1NTBOaVAxNTRDckRMQWxEbEpCanlGRXc4OXpIZ3ZpYjVURUNhQnZwRnF6V0ZfTUlxODItYUlZQnNNRXdWZjN1OHdwY0lXbno2UHFhODBMWTJqallYQWE5Rkl3?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-25T02:05:59Z"
+     },
+     {
+      "title": "Intel (INTC) Falls 1.6%, GF Score 71/100",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aERTSTVtYlh0bDlLODRmcjh4Zkp2b0NyWGhwVlpVdmUxOTQ0Rmtiakp3VS1zNGhFc2hDVGpoME5ENGJVX09Pa3Zod0pOeTEzT3lMdlZLTmQyY3NOZVBMbkpLbWJkM2pteUl1WHNPZVVOR1laNVhPMDZwM1dxdw?oc=5",
+      "source": "GuruFocus",
+      "date": "2026-12-24T23:36:48Z"
+     },
+     {
+      "title": "Intel Corp. stock underperforms Thursday when compared to competitors",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVENtd1hhSDhyc0JNNVhGOTZ0MEgwMVdoTkg2N09TUHU4bG9DUlNZVXk4cHhDZlNhcW1iTmlfZE5QdmxSenlBWWg4LUNxYTZDcC1pQzZadms1eWZmZjQ4aGMtM3EtdWJZcm1DaE5vVUxFb0hERE9jZEtHS0dfVkhqX1ZKMVNUS2lnbDU3SXhUX000Q1NKckFWMGRrRTlLeUxzeDdHeVplWEZGYlF1dmNRZ0RQTWxCc2JFdHV6dlFPai1reWZXUkp3aHc1RGFKdm5DUHFKenJjUV9JWkt0UGRn?oc=5",
+      "source": "MarketWatch",
+      "date": "2026-12-24T21:32:00Z"
+     },
+     {
+      "title": "Intel Macs About to Lose ChatGPT Support; Intel Stock (NASDAQ:INTC) Slips",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3R2czN1LXhGM0ZKTXJ6RnZLeDRuX0E1NmZXNW16d1kyTzdaX0hoZFJpY1Q3bnhxNTByOVpBMF9aSmhveXpWUVJsS3BGbzdUMUsxU3JlVTBlQzJTUGN0NU9OOTJWWHV3dGFLQXEzSktlOW1jSjVWWEVmT19lRnhlOUVTOGd6V0U0bS1ONXlHMTNhRUQ0N3E0UWhyNXM2ejY0?oc=5",
+      "source": "TipRanks",
+      "date": "2026-12-24T19:56:43Z"
+     },
+     {
+      "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-24T19:17:48Z"
+     }
+    ]
+   }
+  ]
+ }
+}

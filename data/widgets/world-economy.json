@@ -1,0 +1,358 @@
+{
+ "id": "world-economy",
+ "title": "World Economy",
+ "type": "macro",
+ "view": "macro",
+ "config_hash": "98d8b94269a3",
+ "attempted": "2026-12-26T08:33:14Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:33:14Z",
+ "error": null,
+ "warnings": [
+  "BIS CPI: HTTP 503 from https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+XM+DE+GB+JP+CN+IN+KR+MY.771",
+  "BIS policy rates: HTTP 503 from https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/M.US+XM+DE+GB+JP+CN+IN+KR+MY"
+ ],
+ "data": {
+  "columns": [
+   {
+    "key": "gdp",
+    "label": "GDP growth",
+    "desc": "Real GDP, % change vs same quarter a year earlier"
+   },
+   {
+    "key": "cpi",
+    "label": "Inflation",
+    "desc": "Consumer prices, % change vs a year earlier"
+   },
+   {
+    "key": "unemp",
+    "label": "Unemployment",
+    "desc": "% of labour force, seasonally adjusted where available"
+   },
+   {
+    "key": "policy",
+    "label": "Policy rate",
+    "desc": "Central bank policy rate, %, end of month"
+   },
+   {
+    "key": "y10",
+    "label": "10Y yield",
+    "desc": "Long-term (≈10-year) government bond yield, monthly average, %"
+   }
+  ],
+  "rows": [
+   {
+    "label": "U.S.",
+    "cells": {
+     "gdp": {
+      "v": 2.2902,
+      "period": "2026-Q3",
+      "prev": 2.1916,
+      "src": "OECD"
+     },
+     "cpi": null,
+     "unemp": {
+      "v": 4.1,
+      "period": "2026-10",
+      "prev": 4.2,
+      "src": "OECD"
+     },
+     "policy": null,
+     "y10": {
+      "v": 4.97,
+      "period": "2026-11",
+      "prev": 5.13,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "Euro area",
+    "cells": {
+     "gdp": null,
+     "cpi": null,
+     "unemp": null,
+     "policy": null,
+     "y10": {
+      "v": 4.0102,
+      "period": "2026-11",
+      "prev": 4.1738,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "Germany",
+    "cells": {
+     "gdp": {
+      "v": 1.1411,
+      "period": "2026-Q3",
+      "prev": 0.9887,
+      "src": "OECD"
+     },
+     "cpi": null,
+     "unemp": {
+      "v": 4.1,
+      "period": "2026-09",
+      "prev": 4.1,
+      "src": "OECD"
+     },
+     "policy": null,
+     "y10": {
+      "v": 3.2955,
+      "period": "2026-11",
+      "prev": 3.4159,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "U.K.",
+    "cells": {
+     "gdp": {
+      "v": 1.9422,
+      "period": "2026-Q3",
+      "prev": 1.3726,
+      "src": "OECD"
+     },
+     "cpi": null,
+     "unemp": {
+      "v": 4.6,
+      "period": "2026-08",
+      "prev": 4.7,
+      "src": "OECD"
+     },
+     "policy": null,
+     "y10": {
+      "v": 5.1974,
+      "period": "2026-11",
+      "prev": 5.3393,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "Japan",
+    "cells": {
+     "gdp": {
+      "v": 1.1124,
+      "period": "2026-Q3",
+      "prev": 1.0737,
+      "src": "OECD"
+     },
+     "cpi": null,
+     "unemp": {
+      "v": 2.4,
+      "period": "2026-10",
+      "prev": 2.4,
+      "src": "OECD"
+     },
+     "policy": null,
+     "y10": {
+      "v": 2.64,
+      "period": "2026-11",
+      "prev": 2.755,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "China",
+    "cells": {
+     "gdp": {
+      "v": 4.5,
+      "period": "2026-Q3",
+      "prev": 4.3,
+      "src": "OECD"
+     },
+     "cpi": null,
+     "unemp": null,
+     "policy": null,
+     "y10": {
+      "v": 1.65,
+      "period": "2026-10",
+      "prev": 1.68,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "India",
+    "cells": {
+     "gdp": {
+      "v": 8.0775,
+      "period": "2026-Q3",
+      "prev": 8.1391,
+      "src": "OECD"
+     },
+     "cpi": null,
+     "unemp": null,
+     "policy": null,
+     "y10": {
+      "v": 7.28,
+      "period": "2026-11",
+      "prev": 7.39,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "Korea",
+    "cells": {
+     "gdp": {
+      "v": 3.4518,
+      "period": "2026-Q3",
+      "prev": 3.7593,
+      "src": "OECD"
+     },
+     "cpi": null,
+     "unemp": {
+      "v": 2.5,
+      "period": "2026-10",
+      "prev": 2.6,
+      "src": "OECD"
+     },
+     "policy": null,
+     "y10": {
+      "v": 3.902,
+      "period": "2026-11",
+      "prev": 4.21,
+      "src": "OECD"
+     }
+    },
+    "cpi_hist": []
+   },
+   {
+    "label": "Malaysia",
+    "cells": {
+     "gdp": {
+      "v": 5.5,
+      "period": "2026-Q3",
+      "prev": 6.0,
+      "src": "DOSM"
+     },
+     "cpi": {
+      "v": 1.9,
+      "period": "2026-11",
+      "prev": 1.9,
+      "src": "DOSM"
+     },
+     "unemp": {
+      "v": 3.0,
+      "period": "2026-10",
+      "prev": 2.9,
+      "src": "DOSM"
+     },
+     "policy": null,
+     "y10": null
+    },
+    "cpi_hist": [
+     [
+      "2024-12",
+      1.7
+     ],
+     [
+      "2025-01",
+      1.7
+     ],
+     [
+      "2025-02",
+      1.5
+     ],
+     [
+      "2025-03",
+      1.4
+     ],
+     [
+      "2025-04",
+      1.4
+     ],
+     [
+      "2025-05",
+      1.2
+     ],
+     [
+      "2025-06",
+      1.1
+     ],
+     [
+      "2025-07",
+      1.2
+     ],
+     [
+      "2025-08",
+      1.3
+     ],
+     [
+      "2025-09",
+      1.5
+     ],
+     [
+      "2025-10",
+      1.3
+     ],
+     [
+      "2025-11",
+      1.4
+     ],
+     [
+      "2025-12",
+      1.6
+     ],
+     [
+      "2026-01",
+      1.6
+     ],
+     [
+      "2026-02",
+      1.4
+     ],
+     [
+      "2026-03",
+      1.7
+     ],
+     [
+      "2026-04",
+      1.9
+     ],
+     [
+      "2026-05",
+      2.0
+     ],
+     [
+      "2026-06",
+      1.9
+     ],
+     [
+      "2026-07",
+      1.8
+     ],
+     [
+      "2026-08",
+      1.9
+     ],
+     [
+      "2026-09",
+      1.8
+     ],
+     [
+      "2026-10",
+      1.9
+     ],
+     [
+      "2026-11",
+      1.9
+     ]
+    ]
+   }
+  ],
+  "as_of": "2026-12-26"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "ai-news",
+ "title": "AI News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "c6b27c760785",
+ "attempted": "2026-12-26T08:35:28Z",
+ "status": "ok",
+ "updated": "2026-12-26T08:35:28Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "date": "2026-12-25T23:25:29Z"
+     },
+     {
+      "title": "'Artificial' makes the OpenAI origin story into a thriller",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
+      "source": "NPR",
+      "date": "2026-12-25T23:11:35Z"
+     },
+     {
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+      "source": "NPR",
+      "date": "2026-12-25T22:23:20Z"
+     },
+     {
+      "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3BpTV9JNE5vMXY1UjRtMFB4VHg2bGdET0M4SU16RV9jZ3NMV09iOUE0c3o2RGdYVTdEWlFYaTYxUXJaLVE1ZHhyX2ZNakRxNm5qRlUzUEg1N1FWSlc2MHdCTlZLYzJfVDkzZEx3eEEyWk9EMWowaXdvcVltdzhGUHBOSUNKenhockFQVTBOSDR2VERCMUlrQllKdDN6Zw?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-25T20:59:02Z"
+     },
+     {
+      "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
+      "source": "Fox News",
+      "date": "2026-12-25T19:15:48Z"
+     },
+     {
+      "title": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjBtSzZrcm43ZzY2SzFGMm90TlZOSUw2TjVjZWdxckZYVmhaQW1EejhyZGs0Z0NwWERKb0paNzRUdUJwekpkTEo1eFJOU1JYWkRScE1lbE45bmhtOXgzVHp1WGNTVEc0WWNhTkNGMmFmQm93YV9BenJsLXZCMW9ESEpOZ0tsSm5YaGxLMGZsUFpkSW5KeDIw?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-25T18:00:04Z"
+     },
+     {
+      "title": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0FRLWg5SmZOdHFuTlV4SS1JZTFRUTgzdzU1cDh4TnIxbXlrTHZNemZYaWVmTXREblZtTTZFcjROWFJsQUp5SEFkeXAyWXhldE9HcnI2NEVydm5BUlRVSGZEcHVZQXhFNDJ6Um5CS1Z0QzhwWmxiMUU4TGxLNm5IbFE1dXZwRjVMOVhHaVBhTHE0a05lRUhZ?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-25T15:42:01Z"
+     },
+     {
+      "title": "Oracle employees who earned $1M+ in 2025 are leaving as OpenAI deal risks mount",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDJOMDFlUEVvSXF1ZXEwcFdTZ200aEdjYmtvOERSUldsbllFakxyX3BqZHdpOUhsMGNiTzhIcVotXzI1dmhFRGYxVloyTW9hRllzTV93WXZWTXhxZFBVYkMySnpXaFlfRExfOFRYSHhiSFlXb0MtNllQOF9xd2Q4LXBCUnVXZzV6Ri1XUHFZN0pOUjRPVy1v?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-25T15:00:00Z"
+     },
+     {
+      "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckRudUlQM1RIakY0UWRPdWxfa3p2WWprVWJlRUJmMEkxQ0ZRakpNcDRGTG5IRWw0ZDhwNWlnMV8weFUwV1dXZjFNdTJoOHAtczJWNHVDY2JHS24yNlNldHRMZmRxOEtYaE1ha1k4VHptd1ViTFpnSmRRazVBcmRDTkplZ3d4aWlZUVdjNmJ2VTlyM3c0T2FzQmV3?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-25T14:03:47Z"
+     },
+     {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "date": "2026-12-25T12:00:00Z"
+     },
+     {
+      "title": "AI safety groups face a hiring crunch even with $687,000 salaries and an application surge",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUJ0NEo1anZWMVpfZnNhTERrSy1aNWFOdzRmSjdBUlJpWWZaU1oydGFoR2RhVjdtQ1Y1SDJLbUhqbjl4bWNrUTF3X2c5OWF1djFMTHFHT0NRMU9GV2FBLWJ1c25HWVBNcW5lZXdjUTdJcnhXdXZGRmo3clNQTFdzektsU0ZCcHdYeTZDemthcXNiM3dtdFJBaXBn?oc=5",
+      "source": "Business Insider",
+      "date": "2026-12-25T10:00:00Z"
+     },
+     {
+      "title": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaV9Ra25TMkM2N3ZhbmlFTExDMTFMUkR6WEtENFV2MGRMVWVYc2h2cU52ekdZUWJSVHlTeGJTRy1DdF91cGh5M1RYeDVtRnQ3eFFqSm9Pck5YbWpHRl9FbGhxSnlsejVZMGs1cUVHWFJGcWF2XzVlaGw4MWQxWS1QYTcyOHdPNnY5bmwwUDE3VkY4d1hOdkZTc0hn?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-25T09:50:45Z"
+     },
+     {
+      "title": "OpenAI resuming internal use of AI model that planned wedding",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yaTF4OVEzQzk5b0k5WUZhT0dyajY0VHVJUVVCVDBLcmJoNFFvTHVuR1V2SEExb2xEWTI2X29vejlpb3JPaUZ6aXpnR3ZNNDAtMy1MY29RTjRHTTJLT0xVQkloajRKX3B5NXlBLW1aZW1VSVN2QnFSeXJDaFZUZ2fSAYQBQVVfeXFMTzJfeWk1ZDF4UTBhdE9UeFM0bnpwZVIwYmdwUFptVlpzTkNFU2lMUXh0STJfQTdOVl85TlFSTVV4LXJmNEFXdklOM2hMdW1obE1Vb3BYRUR0LXo5U2ZNZUZRZnV3WHE4UGxqandhdGE5NTY5Z2h1R0pCOHZmVGY1b05IZDNh?oc=5",
+      "source": "The Hill",
+      "date": "2026-12-24T23:08:00Z"
+     },
+     {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
+      "source": "TechCrunch",
+      "date": "2026-12-24T22:32:42Z"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "site": {
+  "title": "Dashboard",
+  "timezone": "America/Chicago",
+  "refresh_minutes": 5,
+  "sections": [
+   {
+    "id": "home",
+    "title": "Home"
+   },
+   {
+    "id": "markets",
+    "title": "Markets & Economy"
+   },
+   {
+    "id": "gas",
+    "title": "Gas Prices"
+   },
+   {
+    "id": "news",
+    "title": "News"
+   },
+   {
+    "id": "sports",
+    "title": "Sports"
+   },
+   {
+    "id": "research",
+    "title": "Research"
+   }
+  ],
+  "home_order": [
+   "gas-aaa",
+   "costco-gas",
+   "usd-myr",
+   "markets",
+   "key-dates"
+  ]
+ },
+ "generated": "2026-12-26T08:35:58Z",
+ "widgets": [
+  {
+   "id": "gas-aaa",
+   "title": "Gas Prices · AAA",
+   "view": "gas",
+   "size": "wide",
+   "section": "gas",
+   "pinned": true,
+   "refresh": "6h",
+   "status": "ok",
+   "updated": "2026-12-26T08:32:59Z",
+   "attempted": "2026-12-26T08:32:59Z"
+  },
+  {
+   "id": "costco-gas",
+   "title": "Costco Gas · Austin",
+   "view": "costco",
+   "size": "normal",
+   "section": "gas",
+   "pinned": true,
+   "refresh": "3h",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:00Z",
+   "attempted": "2026-12-26T08:33:00Z"
+  },
+  {
+   "id": "usd-myr",
+   "title": "Exchange Rates",
+   "view": "stock",
+   "size": "normal",
+   "section": "markets",
+   "pinned": true,
+   "refresh": "1h",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:01Z",
+   "attempted": "2026-12-26T08:33:01Z"
+  },
+  {
+   "id": "markets",
+   "title": "Markets",
+   "view": "stock",
+   "size": "wide",
+   "section": "markets",
+   "pinned": true,
+   "refresh": "30m",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:03Z",
+   "attempted": "2026-12-26T08:33:03Z"
+  },
+  {
+   "id": "etf-candles",
+   "title": "Stock & ETF Charts · Daily Candles",
+   "view": "candles",
+   "size": "wide",
+   "section": "markets",
+   "pinned": false,
+   "refresh": "30m",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:07Z",
+   "attempted": "2026-12-26T08:33:07Z"
+  },
+  {
+   "id": "market-sentiment",
+   "title": "Market Sentiment · Fear & Greed",
+   "view": "sentiment",
+   "size": "wide",
+   "section": "markets",
+   "pinned": false,
+   "refresh": "30m",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:09Z",
+   "attempted": "2026-12-26T08:33:09Z"
+  },
+  {
+   "id": "sectors",
+   "title": "S&P 500 Sectors · SPDR ETFs",
+   "view": "stock",
+   "size": "wide",
+   "section": "markets",
+   "pinned": false,
+   "refresh": "30m",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:11Z",
+   "attempted": "2026-12-26T08:33:11Z"
+  },
+  {
+   "id": "world-economy",
+   "title": "World Economy",
+   "view": "macro",
+   "size": "wide",
+   "section": "markets",
+   "pinned": false,
+   "refresh": "12h",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:14Z",
+   "attempted": "2026-12-26T08:33:14Z"
+  },
+  {
+   "id": "us-yield-curve",
+   "title": "U.S. Treasury Yield Curve",
+   "view": "yield_curve",
+   "size": "normal",
+   "section": "markets",
+   "pinned": false,
+   "refresh": "3h",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:43Z",
+   "attempted": "2026-12-26T08:33:43Z"
+  },
+  {
+   "id": "key-dates",
+   "title": "Key Dates",
+   "view": "calendar",
+   "size": "normal",
+   "section": "markets",
+   "pinned": true,
+   "refresh": "12h",
+   "status": "ok",
+   "updated": "2026-12-26T08:33:44Z",
+   "attempted": "2026-12-26T08:33:44Z"
+  },
+  {
+   "id": "us-key-events",
+   "title": "U.S. Key Events · Fed, Policy & Events",
+   "view": "events",
+   "size": "wide",
+   "section": "markets",
+   "pinned": false,
+   "refresh": "6h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:21Z",
+   "attempted": "2026-12-26T08:35:21Z"
+  },
+  {
+   "id": "malaysia-key-events",
+   "title": "Malaysia Key Events",
+   "view": "events",
+   "size": "normal",
+   "section": "markets",
+   "pinned": false,
+   "refresh": "6h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:24Z",
+   "attempted": "2026-12-26T08:35:24Z"
+  },
+  {
+   "id": "intel-news",
+   "title": "Intel Stock News",
+   "view": "list",
+   "size": "normal",
+   "section": "news",
+   "pinned": false,
+   "refresh": "1h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:26Z",
+   "attempted": "2026-12-26T08:35:26Z"
+  },
+  {
+   "id": "headlines-world",
+   "title": "Headlines · U.S. & World",
+   "view": "list",
+   "size": "wide",
+   "section": "news",
+   "pinned": false,
+   "refresh": "1h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:26Z",
+   "attempted": "2026-12-26T08:35:26Z"
+  },
+  {
+   "id": "headlines-malaysia",
+   "title": "Headlines · Malaysia",
+   "view": "list",
+   "size": "wide",
+   "section": "news",
+   "pinned": false,
+   "refresh": "1h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:27Z",
+   "attempted": "2026-12-26T08:35:27Z"
+  },
+  {
+   "id": "ai-news",
+   "title": "AI News",
+   "view": "list",
+   "size": "wide",
+   "section": "news",
+   "pinned": false,
+   "refresh": "1h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:28Z",
+   "attempted": "2026-12-26T08:35:28Z"
+  },
+  {
+   "id": "isu-sports",
+   "title": "Iowa State Cyclones · Scores",
+   "view": "scores",
+   "size": "wide",
+   "section": "sports",
+   "pinned": false,
+   "refresh": "30m",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:29Z",
+   "attempted": "2026-12-26T08:35:29Z"
+  },
+  {
+   "id": "sports-news",
+   "title": "Sports · Game Results",
+   "view": "list",
+   "size": "wide",
+   "section": "sports",
+   "pinned": false,
+   "refresh": "1h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:31Z",
+   "attempted": "2026-12-26T08:35:31Z"
+  },
+  {
+   "id": "conf-deadlines",
+   "title": "Conference Deadlines · FPGA / ASIC / Architecture",
+   "view": "deadlines",
+   "size": "wide",
+   "section": "research",
+   "pinned": false,
+   "refresh": "12h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:32Z",
+   "attempted": "2026-12-26T08:35:32Z"
+  },
+  {
+   "id": "research-news",
+   "title": "Research News · Nature, Science, IEEE & more",
+   "view": "list",
+   "size": "wide",
+   "section": "research",
+   "pinned": false,
+   "refresh": "3h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:44Z",
+   "attempted": "2026-12-26T08:35:44Z"
+  },
+  {
+   "id": "fpga-venues",
+   "title": "FPGA Research · TRETS / FPL / FPT",
+   "view": "list",
+   "size": "wide",
+   "section": "research",
+   "pinned": false,
+   "refresh": "1d",
+   "status": "ok",
+   "updated": "2026-12-25T08:55:49Z",
+   "attempted": "2026-12-25T08:55:49Z"
+  },
+  {
+   "id": "fpga-arxiv",
+   "title": "FPGA / ASIC Preprints · arXiv",
+   "view": "list",
+   "size": "normal",
+   "section": "research",
+   "pinned": false,
+   "refresh": "6h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:58Z",
+   "attempted": "2026-12-26T08:35:58Z"
+  },
+  {
+   "id": "fpga-news",
+   "title": "FPGA / ASIC Industry News",
+   "view": "list",
+   "size": "normal",
+   "section": "research",
+   "pinned": false,
+   "refresh": "3h",
+   "status": "ok",
+   "updated": "2026-12-26T08:35:58Z",
+   "attempted": "2026-12-26T08:35:58Z"
+  }
+ ]
+}
