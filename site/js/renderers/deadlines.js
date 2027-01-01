@@ -52,6 +52,6 @@ export function render(body, data) {
       el("th", {}, "When · where"))),
     el("tbody", {}, rows))));
   body.append(el("p", { class: "muted small" },
-    "Deadlines from ccf-deadlines (github.com/ccfddl) and EasyChair calls for papers; AoE = anywhere on Earth (UTC−12). " +
+    "Deadlines from ccf-deadlines (github.com/ccfddl), EasyChair calls for papers and the conference sites; AoE = anywhere on Earth (UTC−12). " +
     "est. = next call not published yet, so last year's deadline + 1 year. Always check the conference site."));
 }

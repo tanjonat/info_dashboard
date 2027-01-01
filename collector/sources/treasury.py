@@ -75,7 +75,10 @@ def collect(ctx: Context) -> dict:
         got = attempt(ctx, f"Treasury {y}", lambda y=y: fetch_year(y))
         if got:
             days.update(got)
-        elif got is None and y == today.year:  # download failed (an empty early-January file is fine)
+        elif got is None and y == today.year:
+            if today.month == 1 and today.day <= 7 and "HTTP 404" in ctx.warnings[-1] and days:
+                ctx.warnings.pop()             # Treasury has no file for the year until its first trading day
+                continue
             raise CollectError("; ".join(ctx.warnings))
     if not days:
         raise CollectError("no Treasury data")

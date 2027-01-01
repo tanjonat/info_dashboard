@@ -92,3 +92,72 @@ def test_collect(monkeypatch, ctx):
             dl.collect(ctx(bad))
     with pytest.raises(CollectError):                          # bad path is caught per conference -> all failed
         dl.collect(ctx({"conferences": [{"name": "X", "ccfddl": "../etc"}]}))
+
+
+def test_easychair_title_with_space_and_time_zone():
+    """ARITH 2027's title is "ARITH 2027: ..." (FPL's has no space) and its deadline is in Beijing time."""
+    cfp = dl.parse_easychair(_text("easychair_arith2027.html"), *dl._tz("UTC+8"))
+    assert cfp["deadline"].astimezone(UTC) == datetime(2027, 1, 23, 15, 59, 59, tzinfo=UTC)
+    assert cfp["abstract"].strftime("%Y-%m-%d") == "2027-01-16" and cfp["tz"] == "UTC+8"
+    assert cfp["conf_date"] == "June 27-30, 2027" and cfp["place"] == "Nanjing, China"
+
+
+def test_one_unreadable_easychair_call_does_not_hide_the_others(monkeypatch):
+    def fake(url, **kw):
+        if url.endswith("fpl2026"):
+            return SimpleNamespace(text=_text("easychair_fpl2026.html"))
+        if url.endswith("FPL2027"):                            # the organizers changed the slug's case
+            return SimpleNamespace(text=_text("easychair_fpl2026.html").replace("2026", "2027"))
+        if url.endswith("fpl2025"):
+            return SimpleNamespace(text="<p>redesigned page</p>")
+        raise CollectError("HTTP 404 from x")
+    monkeypatch.setattr(dl, "http_get", fake)
+    info = dl.fetch_easychair("fpl{year}", [2025, 2026, 2027])
+    assert [d["year"] for d in info["deadlines"]] == [2026, 2027]
+    assert len(info["problems"]) >= 1 and all("404" not in p for p in info["problems"])
+
+
+def test_parse_page():
+    page = dl.parse_page(_text("raw2027.html"), dl.AOE)
+    assert page == {"deadline": datetime(2027, 1, 29, 23, 59, 59, tzinfo=dl.AOE), "abstract": None}
+    page = dl.parse_page("<p>Abstract submission deadline: January 16, 2027<br>Paper submission deadline (firm): "
+                         "<s>January 23, 2027</s> <b>February 1st, 2027</b></p>", UTC)
+    assert page["deadline"].date() == date(2027, 2, 1) and page["abstract"].date() == date(2027, 1, 16)
+    with pytest.raises(CollectError):
+        dl.parse_page("<p>Abstract submission deadline: January 16, 2027</p>", UTC)
+
+
+def test_known_dates_page_and_estimate_details(monkeypatch, ctx):
+    raw = {"name": "RAW", "page": "https://raw.test/", "description": "Workshop",
+           "dates": [{"year": 2027, "deadline": date(2027, 1, 22), "conf_date": "June 1, 2027", "place": "Seattle, USA"}]}
+    page = {"deadline": datetime(2027, 1, 29, 23, 59, 59, tzinfo=dl.AOE), "abstract": None}
+    known, _ = dl.known_dates(raw, page)                       # extended on the page: that wins
+    assert [(d["deadline"].day, d["place"], d["link"]) for d in known] == [(29, "Seattle, USA", "https://raw.test/")]
+    known, _ = dl.known_dates(raw, {**page, "deadline": page["deadline"].replace(year=2028)})
+    assert [(d["year"], d["place"]) for d in known] == [(2027, "Seattle, USA"), (2028, None)]
+
+    monkeypatch.setattr(dl.time, "sleep", lambda s: None)
+
+    class Now(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return cls(2027, 1, 1, tzinfo=tz)
+    monkeypatch.setattr(dl, "datetime", Now)
+
+    def fake(url, **kw):
+        if "raw.test" in url:
+            return SimpleNamespace(text=_text("raw2027.html"))
+        if url.endswith("fpl2026"):
+            return SimpleNamespace(text=_text("easychair_fpl2026.html"))
+        raise CollectError("HTTP 404 from x")
+    monkeypatch.setattr(dl, "http_get", fake)
+    c = ctx({"conferences": [raw, {"name": "FPL", "easychair": "fpl{year}",
+                                   "dates": [{"year": 2027, "conf_date": "August 30, 2027", "place": "Lyon, France"}]},
+                             {"name": "HC", "ccfddl": "DS/hotchips", "dates": [{"year": 2027, "deadline": "2027-03-23"}]}]})
+    monkeypatch.setattr(c, "today", lambda: date(2027, 1, 1))
+    got = {r["name"]: r for r in dl.collect(c)["items"]}
+    assert got["RAW"]["deadline_local"] == "2027-01-29" and not got["RAW"]["estimated"]
+    assert got["RAW"]["description"] == "Workshop"
+    assert got["FPL"]["estimated"] and got["FPL"]["place"] == "Lyon, France" and got["FPL"]["deadline_local"] == "2027-04-03"
+    assert got["HC"]["deadline_local"] == "2027-03-23"         # the feed failed; the typed-in date still stands
+    assert any(w.startswith("HC:") for w in c.warnings)

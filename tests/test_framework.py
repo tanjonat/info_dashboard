@@ -148,7 +148,7 @@ widgets:
 
 def test_every_view_has_a_renderer():
     index = (ROOT / "site" / "js" / "renderers" / "index.js").read_text(encoding="utf-8")
-    exported = set(re.search(r"RENDERERS\s*=\s*\{([^}]*)\}", index).group(1).replace(" ", "").split(","))
+    exported = set(re.search(r"RENDERERS\s*=\s*\{([^}]*)\}", index).group(1).replace(" ", "").replace("\n", "").split(","))
     for src in REGISTRY.values():
         if src.type == "fake":
             continue
@@ -236,6 +236,9 @@ def test_real_config_sections():
     assert cfg["site"]["home_order"] == ["gas-aaa", "costco-gas", "usd-myr", "markets", "key-dates"]
     assert [x["id"] for x in cfg["site"]["sections"]] == ["home", "markets", "gas", "news", "sports", "research"]
     research = [w["id"] for w in cfg["widgets"] if w["section"] == "research"]
+    mk = [w["id"] for w in cfg["widgets"] if w["section"] == "markets"]
+    assert mk.index("us-economy") < min(mk.index("sectors"), mk.index("world-economy"))   # near the top
+    assert {"sp500-pe", "grad-jobs"} < set(mk)
     assert research == ["conf-deadlines", "research-news", "fpga-venues", "fpga-arxiv", "fpga-news"]
     assert not any(w["pinned"] for w in cfg["widgets"] if w["section"] == "research")
     sports = [w["id"] for w in cfg["widgets"] if w["section"] == "sports"]

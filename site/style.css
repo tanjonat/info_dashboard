@@ -264,3 +264,17 @@ table.dl td.dl-left { color: var(--ink-2); font-size: 12px; }
 table.dl tr.dl-soon td.dl-left { color: var(--down); font-weight: 600; }
 table.dl tr.dl-est td { color: var(--muted); }
 table.dl tr.dl-est td a { color: var(--ink-2); }
+
+/* stat tiles (U.S. economy, S&P 500 P/E, jobs by major) */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 10px 16px; margin: 2px 0 10px; }
+.stat-label { font-size: 12px; font-weight: 600; color: var(--ink-2); }
+.stat-value { font-size: 26px; font-weight: 600; line-height: 1.25; }
+.stat-value .tag { vertical-align: middle; font-weight: 400; }
+
+/* jobs by major */
+.majors { max-height: 560px; overflow-y: auto; }
+.majors td .meter { margin-top: 3px; margin-left: auto; max-width: 110px; }
+.majors tr.major-mark td { font-weight: 600; background: color-mix(in srgb, var(--series-1) 10%, transparent); }
+.majors tr.major-all td { color: var(--ink-2); }
+.th-sort { border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.th-sort:hover { color: var(--ink); text-decoration: underline; }

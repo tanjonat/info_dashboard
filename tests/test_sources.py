@@ -609,3 +609,20 @@ def test_stock_tabs_display_and_tab_labels(monkeypatch, ctx):
     assert (q1["symbol"], q2["symbol"]) == ("MYR=X", "SGDMYR=X")       # configured symbol, not Yahoo's alias
     with pytest.raises(CollectError, match="cards, table or tabs"):
         stock.collect(ctx({"display": "grid", "tickers": ["X"]}))
+
+
+def test_treasury_no_file_yet_in_the_first_week_of_january(monkeypatch, ctx):
+    from datetime import date as _date
+    days = treasury.parse_csv(TREASURY_CSV)
+
+    def fetch(y):
+        if y == 2027:
+            raise treasury.CollectError("HTTP 404 from https://home.treasury.gov/x")
+        return days if y == 2026 else {}
+    monkeypatch.setattr(treasury, "fetch_year", fetch)
+    c = ctx({})
+    monkeypatch.setattr(c, "today", lambda: _date(2027, 1, 1))
+    assert treasury.collect(c)["curves"][0]["date"].startswith("2026") and not c.warnings
+    monkeypatch.setattr(c, "today", lambda: _date(2027, 2, 1))            # by February a 404 is a real failure
+    with pytest.raises(treasury.CollectError):
+        treasury.collect(c)

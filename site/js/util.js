@@ -59,6 +59,8 @@ const DAY_FMT_Y = new Intl.DateTimeFormat(undefined, { month: "short", day: "num
 const MON_FMT = new Intl.DateTimeFormat(undefined, { month: "short", timeZone: "UTC" });
 export const fmtDay = (ms) => DAY_FMT.format(ms);
 export const fmtDayY = (ms) => DAY_FMT_Y.format(ms);
+const MON_FMT_Y = new Intl.DateTimeFormat(undefined, { month: "short", year: "numeric", timeZone: "UTC" });
+export const fmtMonth = (ms) => MON_FMT_Y.format(ms);
 
 export function money(v, digits = 2, currency = "USD") {
   if (v == null || Number.isNaN(v)) return "—";
@@ -130,13 +132,28 @@ function monthTicks(min, max) {
   return out;
 }
 
+/** Ticks and labels for a date axis: days, months, quarters ("Jan 2026") or years, by the length of the range. */
+export function dateTicks(lo, hi) {
+  const days = (hi - lo) / 86400000, months = monthTicks(lo, hi);
+  if (days > 900) {
+    const years = months.filter((t) => new Date(t.value).getUTCMonth() === 0);
+    const step = Math.ceil(years.length / 10);
+    return { ticks: years.filter((t) => new Date(t.value).getUTCFullYear() % step === 0),
+      label: (v) => String(new Date(v).getUTCFullYear()) };
+  }
+  if (days > 400) {
+    return { ticks: months.filter((t) => new Date(t.value).getUTCMonth() % 3 === 0), label: fmtMonth };
+  }
+  return months.length >= 2 ? { ticks: months, label: (v) => MON_FMT.format(v) } : { ticks: null, label: fmtDay };
+}
+
 /**
- * Line chart over dates.
+ * Line chart over dates. monthly: the points are months, so the tooltip says "Nov 2026" rather than a day.
  * series: [{label, color, dashed, points: [["YYYY-MM-DD", value], ...]}]
  * yMin / yMax fix the value axis; bands: [{from, to, color, label}] shade horizontal value ranges.
  */
 export function lineChart(container, series,
-  { minMs, maxMs, yFormat = (v) => money(v), short = false, yMin, yMax, bands = [] } = {}) {
+  { minMs, maxMs, yFormat = (v) => money(v), short = false, yMin, yMax, bands = [], monthly = false } = {}) {
   setupChart();
   const box = el("div", { class: short ? "chart short" : "chart" });
   const canvas = el("canvas", { role: "img", "aria-label": series.map((s) => s.label).join(", ") });
@@ -153,16 +170,16 @@ export function lineChart(container, series,
     ...datasetStyle(s, surface),
     data: s.points.map(([d, v]) => ({ x: dayMs(d), y: v })).filter((p) => p.x >= lo && p.x <= hi),
   }));
-  const opts = baseOptions(yFormat, (items) => (items.length ? fmtDayY(items[0].parsed.x) : ""),
-    (item) => ` ${item.dataset.label}: ${yFormat(item.parsed.y)}  (${fmtDay(item.parsed.x)})`);
+  const opts = baseOptions(yFormat, (items) => (items.length ? (monthly ? fmtMonth : fmtDayY)(items[0].parsed.x) : ""),
+    (item) => ` ${item.dataset.label}: ${yFormat(item.parsed.y)}${monthly ? "" : `  (${fmtDay(item.parsed.x)})`}`);
   opts.parsing = false;
+  const axis = dateTicks(lo, hi);
   opts.scales.x = {
     type: "linear", min: lo, max: hi,
-    // Month labels for long ranges; day labels ("Nov 23") when the range is under ~2 months.
-    afterBuildTicks: (scale) => { const t = monthTicks(lo, hi); if (t.length >= 2) scale.ticks = t; },
+    afterBuildTicks: (scale) => { if (axis.ticks) scale.ticks = axis.ticks; },
     ticks: {
-      color: cssVar("--muted"), font: { size: 11 }, maxRotation: 0, maxTicksLimit: 8,
-      callback: (v) => (monthTicks(lo, hi).length >= 2 ? MON_FMT.format(v) : fmtDay(v)),
+      color: cssVar("--muted"), font: { size: 11 }, maxRotation: 0, maxTicksLimit: 12,
+      callback: axis.label,
     },
     grid: { display: false }, border: { color: cssVar("--axis") },
   };

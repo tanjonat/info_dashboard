@@ -12,6 +12,10 @@
     import { render as sentiment, zoneOf, periodFrom } from "/js/renderers/sentiment.js";
     import { render as costco } from "/js/renderers/costco.js";
     import { render as deadlines, timeLeft } from "/js/renderers/deadlines.js";
+    import { render as economy, moved } from "/js/renderers/us_economy.js";
+    import { render as valuation, versus } from "/js/renderers/valuation.js";
+    import { render as jobs, pickRows } from "/js/renderers/college_labor.js";
+    import { dateTicks } from "/js/util.js";
 
     const results = [];
     async function t(name, fn) {
@@ -272,6 +276,76 @@
         const n = parseInt(c.slice(1), 16); return `rgb(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255})`; }), "table keys match lines");
     });
 
+
+    const months = (y0, n, f) => Array.from({ length: n }, (_, i) => [`${y0 + Math.floor(i / 12)}-${String(i % 12 + 1).padStart(2, "0")}-01`, f(i)]);
+    const click = (b, text) => [...b.querySelectorAll("button")].find((x) => x.textContent.startsWith(text)).click();
+    const chartOf = (b) => window.Chart.getChart(b.querySelector("canvas"));
+
+    await t("date axis: months, quarters, years", () => {
+      const ms = (s) => Date.parse(s);
+      const q = dateTicks(ms("2024-12-01"), ms("2026-11-01")), y = dateTicks(ms("2000-01-01"), ms("2026-11-01"));
+      eq(q.ticks.map((x) => q.label(x.value)).slice(0, 2), ["Jan 2025", "Apr 2025"]);
+      ok(y.ticks.length <= 10 && /^\d{4}$/.test(y.label(y.ticks[0].value)), "years");
+      eq(dateTicks(ms("2026-11-01"), ms("2026-11-20")).ticks, null);
+    });
+
+    await t("U.S. economy: tiles, changes as shown, chart tabs and periods", () => {
+      eq([moved(3.68, 3.74), moved(4.0, 4.1), moved(3.1, 2.9)], ["unchanged", "▼ 0.1 pts", "▲ 0.2 pts"]);
+      const b = mount();
+      const m = (key, kind, value, extra = {}) => ({ key, label: key, note: "", kind, value, month: "2026-11", prev: value + 0.1,
+        prev_month: "2026-10", year_ago: 2.7, mom: null, points: months(2005, 263, (i) => 2 + i % 5), ...extra });
+      economy(b, { metrics: [m("CPI", "inflation", 3.68, { prev_month: "2026-09", mom: -0.08 }), m("Core CPI", "inflation", 2.9),
+        m("Unemployment", "rate", 4.0)] }, { id: "t-econ" }, SITE);
+      const tiles = [...b.querySelectorAll(".stat")];
+      eq(tiles.length, 3);
+      eq(tiles[0].querySelector(".stat-value").textContent, "3.7%");
+      ok(tiles[0].textContent.includes("from Sep 2026") && tiles[0].textContent.includes("−0.1% on the month"), tiles[0].textContent);
+      eq(chartOf(b).data.datasets.map((d) => d.label), ["CPI", "Core CPI"]);
+      eq(chartOf(b).data.datasets[0].data.length, 61, "5Y of months");
+      click(b, "Unemployment"); click(b, "All");
+      eq(chartOf(b).data.datasets.map((d) => d.label), ["Unemployment"]);
+      eq(chartOf(b).data.datasets[0].data.length, 263);
+    });
+
+    await t("S&P 500 P/E: both lines on one chart, estimate appended and marked", () => {
+      eq([versus(17.1, 19.1), versus(19.14, 19.1), versus(20, 19.1)], ["below", "at", "above"]);
+      const pts = months(2017, 120, (i) => 17 + i % 4);
+      const data = { url: "https://www.factset.com/earningsinsight", series: { forward: pts, trailing: pts.map(([d, v]) => [d, v + 5]) },
+        report: { date: "2026-12-18", price_date: "2026-12-17", forward: { value: 16.9, avg5: 19.7, avg10: 19.1 }, trailing: { value: 22.6, avg5: 24.4, avg10: 23.7 } },
+        estimate: { date: "2026-12-31", forward: 17.1, trailing: 22.8 } };
+      let b = mount();
+      valuation(b, data, { id: "t-pe" }, SITE);
+      eq(chartOf(b).data.datasets.map((d) => d.label), ["Trailing P/E", "Forward P/E"]);
+      eq(chartOf(b).data.datasets[1].data.at(-1).y, 17.1);
+      eq([...b.querySelectorAll(".stat-value")].map((x) => x.textContent), ["22.8est.", "17.1est."]);
+      ok(b.textContent.includes("FactSet 16.9 on Dec 17, 2026"), b.textContent);
+      b = mount();
+      valuation(b, { ...data, estimate: null }, { id: "t-pe2" }, SITE);
+      eq([...b.querySelectorAll(".stat-value")].map((x) => x.textContent), ["22.6", "16.9"]);
+    });
+
+    await t("jobs by major: highlight, sort, show all, trends", () => {
+      const mj = (name, u, e, rank) => ({ name, unemployment: u, underemployment: e, wage_early: 60000, wage_mid: 90000, rank });
+      const data = { majors: [mj("Art", 7.9, 60, 1), mj("Computer Engineering", 7.8, 15.8, 2), mj("Marketing", 4.4, 49.3, 3), mj("Nursing", null, 12, null)],
+        overall: mj("Overall", 4.2, 39.4), majors_year: 2024, url: "https://www.newyorkfed.org/x", release: "Nov 2026",
+        featured: [{ name: "Marketing" }, { name: "Computer Engineering", highlight: true }, { name: "Gone" }],
+        trends: { unemployment: { "Young workers": months(2016, 129, () => 7), "Recent graduates": months(2016, 129, () => 5) }, underemployment: {} } };
+      eq(pickRows(data, false, null).map((m) => m.name), ["Marketing", "Computer Engineering"]);
+      eq(pickRows(data, true, "unemployment").map((m) => m.name), ["Art", "Computer Engineering", "Marketing", "Nursing"]);
+      const b = mount();
+      jobs(b, data, { id: "t-jobs" }, SITE);
+      ok(b.querySelector(".stats").textContent.includes("2nd highest of 4 majors"), b.textContent);
+      const names = () => [...b.querySelectorAll("tbody tr td:first-child")].map((x) => x.textContent);
+      eq(names(), ["All majors", "Marketing", "Computer Engineering"]);
+      eq(b.querySelector("tr.major-mark td").textContent, "Computer Engineering");
+      click(b, "Unemployed");
+      eq(names(), ["All majors", "Computer Engineering", "Marketing"]);
+      click(b, "Show all 4");
+      eq(names().length, 5);
+      click(b, "Unemployment trend");
+      eq(chartOf(b).data.datasets.map((d) => d.label), ["Recent graduates", "Young workers"]);
+      ok(![...b.querySelectorAll("button")].some((x) => x.textContent === "Underemployment trend"), "empty trend has no tab");
+    });
 
     await t("deadlines: time left wording", () => {
       const now = Date.parse("2026-11-28T12:00:00Z");

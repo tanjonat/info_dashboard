@@ -106,6 +106,15 @@ widgets:
             - {symbol: VOO, label: Vanguard S&P 500}
             - {symbol: VGT, label: Vanguard Info Tech}
 
+  - id: us-economy
+    type: us_economy
+    title: U.S. Inflation & Unemployment
+    section: markets
+    refresh: 6h
+    size: wide
+    options:
+      since: 2000-01            # start of the charts
+
   - id: etf-candles
     type: candles
     title: Stock & ETF Charts · Daily Candles
@@ -126,6 +135,41 @@ widgets:
       periods: [1W, 1M, 3M, 6M, YTD, 1Y]     # MTD is also available
       default_period: YTD
       events_from: us-key-events   # "Key U.S. events" checkbox: markers from that widget
+
+  - id: sp500-pe
+    type: valuation
+    title: S&P 500 P/E · Trailing & Forward
+    section: markets
+    refresh: 6h                 # FactSet's report is weekly; the estimate follows the daily close
+    size: wide
+
+  - id: grad-jobs
+    type: college_labor
+    title: Jobs by Major · Recent Graduates
+    section: markets
+    refresh: 1d                 # by major: every February; trends: every quarter
+    size: wide
+    options:
+      since: 1990-01
+      majors:                   # names as in the New York Fed's table; "Show all" lists the rest
+        - {name: Computer Engineering, highlight: true}
+        - Computer Science
+        - Electrical Engineering
+        - Information Systems & Management
+        - Business Analytics
+        - Mathematics
+        - Mechanical Engineering
+        - Civil Engineering
+        - General Business
+        - Business Management
+        - Marketing
+        - Finance
+        - Accounting
+        - Economics
+        - Communications
+        - Psychology
+        - Biology
+        - Nursing
 
   - id: market-sentiment
     type: sentiment
@@ -454,12 +498,19 @@ widgets:
     options:
       # ccfddl: file under github.com/ccfddl/ccf-deadlines/conference/ (DS = architecture & systems)
       # easychair: the call-for-papers slug, for conferences ccf-deadlines doesn't track
+      # dates: typed in from the conference site (wins for that year); page: site re-read for extended deadlines
       conferences:
         - {name: FPGA, ccfddl: DS/fpga}
         - {name: FCCM, ccfddl: DS/fccm}
-        - {name: FPL, easychair: "fpl{year}"}
+        - name: FPL
+          easychair: "fpl{year}"
+          dates: [{year: 2027, conf_date: "August 30 - September 3, 2027", place: "Lyon, France", link: "https://2027.fpl.org/"}]
         - {name: FPT, ccfddl: DS/fpt}
-        - {name: ARITH, easychair: "ARITH{year}"}
+        - {name: ARITH, easychair: "ARITH{year}", timezone: UTC+8}   # arith34.org: 23:59 Beijing time
+        - name: RAW
+          description: Reconfigurable Architectures Workshop (at IPDPS)
+          page: https://raw.necst.it/
+          dates: [{year: 2027, deadline: 2027-01-29, conf_date: "June 1, 2027", place: "Seattle, USA"}]
         - {name: SC, ccfddl: DS/sc}
         - {name: DAC, ccfddl: DS/dac}
         - {name: ICCAD, ccfddl: DS/iccad}
@@ -468,7 +519,10 @@ widgets:
         - {name: MICRO, ccfddl: DS/micro}
         - {name: HPCA, ccfddl: DS/hpca}
         - {name: ASPLOS, ccfddl: DS/asplos}
-        - {name: Hot Chips, ccfddl: DS/hotchips}
+        - name: Hot Chips
+          ccfddl: DS/hotchips
+          page: https://hotchips.org/
+          dates: [{year: 2027, deadline: 2027-03-23, conf_date: "August 22-24, 2027", place: "Stanford, USA", comment: Presentation or poster proposal}]
         - {name: ASAP, ccfddl: DS/asap}
         - {name: ICCD, ccfddl: DS/iccd}
 
