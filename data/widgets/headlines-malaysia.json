@@ -1,0 +1,191 @@
+{
+ "id": "headlines-malaysia",
+ "title": "Headlines · Malaysia",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "5740ee5646ec",
+ "attempted": "2027-01-02T17:04:54Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:04:54Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "星洲日报 Sin Chew",
+    "items": [
+     {
+      "title": "美以再空袭伊朗 特朗普：穆杰塔巴料已丧生",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3dMR2Q0MzlmeEhQd1lFNnFOUmZfZFZ3R0RXalM1bk1KaUxiVDlpUmZReEYtLV9YMUQzWE9wZGZFS2hjdTI0d0FKSnJaQkJwekRxV2gtMjJORWFRdFNzNGtqWjhCSXJsVmFpNVpmT3R4X05sNVo4NmI1M2N2Z2pYYkhEM1E?oc=5",
+      "source": "星洲日报",
+      "date": "2027-01-02T11:46:18Z"
+     },
+     {
+      "title": "2026年汽车总销量上看81万辆 分析:折扣战恐侵蚀赚幅",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaLTNscWlSZGhXR1JuMzV1dm9wcUUyeXl5ZUxuYVNNUExhYmtSeWVqQzZxZ2hOQTc5RFRhdWpSM0xtUkN3aEhVNkNTdFZadWgtZzVKUDNoRkJKSEo5MEJxV1NpZkdTNDRTSnBMdGZ3RzV2eEd4QzZ1dU9uNWw?oc=5",
+      "source": "星洲日报",
+      "date": "2027-01-02T08:43:19Z"
+     },
+     {
+      "title": "巴生港口货柜吞吐量创新高 2026增长6.2%",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51OFhiVXhaejl2WWU2OUFkSVpCSHBvUkxIMnJXZ0VvbnFVc2FQSE9GOGUwY0RFeEUtQjBVTHpEMG5EQmJ5dllpSVd3WUZSMVVadzk2dnI4a0hCR21MNWxWYkdOZjh6dktRYV9LTUo5RmRBalQ4Slg2LW9ZYw?oc=5",
+      "source": "星洲日报",
+      "date": "2027-01-02T07:27:43Z"
+     },
+     {
+      "title": "内阁会议 巫统特大 国会复会 本月3节点牵动政局",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ubzVOYjhYSm9ieWt3VjFVYl85aHNBUVVzVnJQenl4Rl95dGEtemplRk5LQzh3ZnNibVJJakQweHZyOE05bE9ScnpIOUVNNnhFTjBYTUVxOW1CRzZEcXlXU0VXdWkwSFNvWEZaRFpGZEFwOGYyN1luanhSdw?oc=5",
+      "source": "星洲日报",
+      "date": "2027-01-02T07:25:50Z"
+     },
+     {
+      "title": "“学校不应6:50pm放学” 教长：加强监督上课时间表",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5eEFFNFJacW1mVTd3TUtURlhvM1FDbk5EQjBYNVlFc3hlN2M1MW1jZXNQcld0Rkc4clpPQnhHanFHbkdiN0dfZFBwbXRYVE40eEhyNjhieDVWc2ZMdG03cnVWdjlmd0hXazNzbzVuNTM3Z2paVzBwa3g0Yw?oc=5",
+      "source": "星洲日报",
+      "date": "2027-01-02T06:46:43Z"
+     }
+    ]
+   },
+   {
+    "label": "New Straits Times",
+    "items": [
+     {
+      "title": "Day 18: 98.36pct of Kayu Madang landfill fire extinguished",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVdlbkplUUtfZDB2N0xTY2VWYUpyNkRUSWZYZFBsX0w5Ni1VU1ZEN2VwQXhUTmF5N2MxZ1lDdTI5S1h0VkpZUGRGTWQzYVBJVTdSVlFBNFhtYzhPamlpTnhTNm85YWR3MFFwbmxzVGJYcFdJeXU3cDViaTdJX2h0NlJPUEFmcG1HZWFReGlRbUpRS1JjOTcwWl9JelcxMG1ldUlXQU16Vmw4UdIBrwFBVV95cUxOSUQwRVhmTWVoSFBYN0M5TmZGMUFTS0VadGVvaGs2Z185clItajhNYzA2M2tweWczVzZvYXNXNXlaanlBN25uYUgxWkRQTE5BODN0eG5oNXZReGxTdjRWY1E0eXY5eVBUMXQyeWZiZ0tTWHc2M0I2OW9WVENqZWlRNG1TQ3dBOTF3N3J5Q1NMU0JJY285aWhMYTYxaFU3RFR5QXhhcUR0SDhXOC1YVjRB?oc=5",
+      "source": "NST",
+      "date": "2027-01-02T16:00:55Z"
+     },
+     {
+      "title": "Trump says huge new attacks aim to destroy Iran's military",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlAxVlRmRUtVOWVLUzRYc0dwdmljRFFWZzZhMUxiY2FsMXJWSFIzTmp0WnlrLUM2di1sY3BHbjNJUXlkVnNUc2tGUnhTU3dDXzlXMVJuS3Jfb2FIa2EtRGhGX2YzZFkwcXE1bU9FNkRjOU5mZHpaZDBnZU9kOE9nRmw5MXlVMUFpV1RHM3doeU5YNHR6cnlmSGFpQk9YWHFfOF91YUVORDLSAa4BQVVfeXFMTlpBNGYxRWxCdnJ3OElsQXJjOC1NR2FJTzJ4dU12VWpibUFpSGdZLUZEcnh4VmJtenZvRmFlaFVVOVR0Z09lZlRZWE00dUdULWNlOUNJcUdNbUZVdzdrejlaLWwzSmZBSDhVbDdKN0JJc0ZoVGRuVlhGZURMRXBBQkIzNThJRERfMHlOWUVab2xMeW9XSW4tY2dMcmxXdHd3X0lHSFd5NXFnMUdGQUVR?oc=5",
+      "source": "NST",
+      "date": "2027-01-02T15:53:05Z"
+     },
+     {
+      "title": "Immigration Department dismisses claims of surge in Bangladeshi arrivals",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS3NNZmRrTWdSSVRpSndCcXZEZExRRUZONk94cUU5aWNEcmRRQlFQM05hU1k3T0FTeHd3ektRQkpwUnpKSjdFSGtFRUY1WHdENUN2RERjR1U2bERHZUhyTUFZSzFNUjRRU2VtRFk4dTljaEhZRTg0a1Y3UE1MTUhyUTVHYkx1ZTUzR3ZzSlJpR1dUemdNRlFydFFMRWVDaFFRQjhIY1JDZ1Z6T0x0b2R2Z0lyMFlJVVVB0gG-AUFVX3lxTE9SNkt2QnpfdGo5MGxBOXBuN1F1MzNDT1IyM2JWYjNBTEg4dDNDeGtoVWQySDdoUjdnUDVoZGVZVGhqcG5HT3V0c3lSa2ZOeHk0RkNyT25KdWd3US15QWUxZkhkbS1CM1RVb09lZnNDRFNUTVVMTEkya0NUVzdGbE1mLWFZUGZyQlJJU1BWQzRsRXVieHJ4R3BnXzNRWENweVFyYnhlUDVCaXA4bnJaLW1jcHByUmtJbnd5T1lXU0E?oc=5",
+      "source": "NST",
+      "date": "2027-01-02T15:44:37Z"
+     },
+     {
+      "title": "NST Leader: Deadly highway habits fuel rising road deaths in Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVEyaXNuR1N0bkp5QmU5VEpwbldlcWZkNWlNU29MTUZDQm9XYXBqTUJKZWpKd0dOa1FZakFsUTBKZnpZU3VibEdjMXRxcXF4QTRsZDZqU0tlaUlRSkU2bDZMcmtlZEFGZ19sZXVSS09Pb3RCTHVNb0lmYmNJVUpFNmRTMmQ1N2lObElBOHJ3Zkt0bVdXcjZkWUNNVXdtTW85TzgwUEtfZTIyZURacjY1Uko0WjJEeFFVUzlBUNIBwgFBVV95cUxOelhqLUR4dndveS1WQWZ6dEo1TTV1WHlCdUJ4OHFLM3MwLW9jamZwMVN2X3lmOFByX2tlNUpMckg3d1F5M0JVY1JJVFU1aXBoNVlYVVloRVg0YkU4MXNzV0wtSzFrY2NmWm44VUJrRkJrajJsQlR6bWxpWW0tZzBTMThmeWh4Tzdpend0T3ZLbmVPWE9sUzRzcVlIeVJnLXFlZEt5LURaNXUxYnFnZ2tHWEc1dmdNbHpva3pTTHZzSEJPdw?oc=5",
+      "source": "NST",
+      "date": "2027-01-02T15:15:14Z"
+     },
+     {
+      "title": "Woman feared drowned after trying to save 2 children in Kelantan river",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWDh6NlZreEZrbmNtN1IzQWxyT0ZPcWtuYWtmRUFjNUN4SmEza3hadnlkZldtZGozeVF0cjBYSU1PbmdyalBETkhuRTZVM2xsLUZjbjl3ckFlWk1HMFVTVmo1dDcyajd1cjltRlhIaTBpbW1RaUE4ZEZRNTZ5TUQ2dUh4alA4eXR2QmdRZTREYUtQX3k4RFhiUERuaE5zQXRTUGR6WnV6NjZ5S3Y5WmppVVVNZVpNUzAwYV80Z0cxTU0tX1lSeWoxN09yd9IBvgFBVV95cUxPeDhwV1BJalV0U0ZaNFo2a1FNMk9Nd2drbC1FXzhvZUVNTllFYVF1aDNUcXY2NnQ5UVN5WFhTeW1reTloWEFLaWp5STU5UzFvanZxVkN6ZTlDMWMwSlpOVld4VkJrNy1GM1RBR2Q1M0dFNWl0Zy1zRmVMYUNNdXQwR3VFcW1TRWRrSFU3cHNMaG1UNXVYZVJ6NHdUS0NDQmZtZUNNTDdyUWpBSDNBQ3dPdG9rbklmRk1KanpkWHVR?oc=5",
+      "source": "NST",
+      "date": "2027-01-02T15:06:57Z"
+     }
+    ]
+   },
+   {
+    "label": "Malaysiakini",
+    "items": [
+     {
+      "title": "Ex-MP urges PM to establish Teoh Beng Hock Law Reform Commission",
+      "url": "https://www.malaysiakini.com/news/917611-ex-mp-urges-pm-to-establish-teoh-beng-hock-law-reform-commission",
+      "source": "Malaysiakini",
+      "date": "2027-01-02T12:00:00Z"
+     },
+     {
+      "title": "Akmal takes on 3 Harapan lawmakers, claims they also posted botched Jalur Gemilang graphics",
+      "url": "https://www.malaysiakini.com/news/917619-akmal-takes-on-3-harapan-lawmakers-claims-they-also-posted-botched-jalur-gemilang-graphics",
+      "source": "Malaysiakini",
+      "date": "2027-01-02T11:36:21Z"
+     },
+     {
+      "title": "US-Israel strikes on Iran: MAHB issues travel advisory as flights disrupted",
+      "url": "https://www.malaysiakini.com/news/917615-us-israel-strikes-on-iran-mahb-issues-travel-advisory-as-flights-disrupted",
+      "source": "Malaysiakini",
+      "date": "2027-01-02T10:12:56Z"
+     },
+     {
+      "title": "Malacca govt keeping close eye on Utem crisis, but giving federal authorities space to act",
+      "url": "https://www.malaysiakini.com/news/917609-malacca-govt-keeping-close-eye-on-utem-crisis-but-giving-federal-authorities-space-to-act",
+      "source": "Malaysiakini",
+      "date": "2027-01-02T08:47:22Z"
+     },
+     {
+      "title": "Jalur Gemilang gaffe: Cops to summon Akmal soon",
+      "url": "https://www.malaysiakini.com/news/917606-jalur-gemilang-gaffe-cops-to-summon-akmal-soon",
+      "source": "Malaysiakini",
+      "date": "2027-01-02T08:29:34Z"
+     }
+    ]
+   },
+   {
+    "label": "当今大马 Malaysiakini 中文",
+    "items": [
+     {
+      "title": "民航局指示航空公司，重新评估西亚航线营运风险",
+      "url": "https://www.malaysiakini.com/news/917621-%E6%B0%91%E8%88%AA%E5%B1%80%E6%8C%87%E7%A4%BA%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E9%87%8D%E6%96%B0%E8%AF%84%E4%BC%B0%E8%A5%BF%E4%BA%9A%E8%88%AA%E7%BA%BF%E8%90%A5%E8%BF%90%E9%A3%8E%E9%99%A9",
+      "source": "当今大马",
+      "date": "2027-01-02T13:09:55Z"
+     },
+     {
+      "title": "宏愿党向国盟喊话，有意上阵彭亨2国席2州席",
+      "url": "https://www.malaysiakini.com/news/917616-%E5%AE%8F%E6%84%BF%E5%85%9A%E5%90%91%E5%9B%BD%E7%9B%9F%E5%96%8A%E8%AF%9D%E6%9C%89%E6%84%8F%E4%B8%8A%E9%98%B5%E5%BD%AD%E4%BA%A82%E5%9B%BD%E5%B8%AD2%E5%B7%9E%E5%B8%AD",
+      "source": "当今大马",
+      "date": "2027-01-02T10:49:44Z"
+     },
+     {
+      "title": "乡区部重新检视政策与计划，PuTERA35续推待定",
+      "url": "https://www.malaysiakini.com/news/917604-%E4%B9%A1%E5%8C%BA%E9%83%A8%E9%87%8D%E6%96%B0%E6%A3%80%E8%A7%86%E6%94%BF%E7%AD%96%E4%B8%8E%E8%AE%A1%E5%88%92putera35%E7%BB%AD%E6%8E%A8%E5%BE%85%E5%AE%9A",
+      "source": "当今大马",
+      "date": "2027-01-02T07:52:15Z"
+     },
+     {
+      "title": "警查大卫乌丁涉政治献金指控，再捕9人累计38落网",
+      "url": "https://www.malaysiakini.com/news/917593-%E8%AD%A6%E6%9F%A5%E5%A4%A7%E5%8D%AB%E4%B9%8C%E4%B8%81%E6%B6%89%E6%94%BF%E6%B2%BB%E7%8C%AE%E9%87%91%E6%8C%87%E6%8E%A7%E5%86%8D%E6%8D%959%E4%BA%BA%E7%B4%AF%E8%AE%A138%E8%90%BD%E7%BD%91",
+      "source": "当今大马",
+      "date": "2027-01-02T03:29:05Z"
+     },
+     {
+      "title": "SPM重考试卷准备就绪，将按既定时间表考试",
+      "url": "https://www.malaysiakini.com/news/917585-spm%E9%87%8D%E8%80%83%E8%AF%95%E5%8D%B7%E5%87%86%E5%A4%87%E5%B0%B1%E7%BB%AA%E5%B0%86%E6%8C%89%E6%97%A2%E5%AE%9A%E6%97%B6%E9%97%B4%E8%A1%A8%E8%80%83%E8%AF%95",
+      "source": "当今大马",
+      "date": "2027-01-02T01:40:03Z"
+     }
+    ]
+   },
+   {
+    "label": "The Star",
+    "items": [
+     {
+      "title": "The new 60/40 plan",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTktbWcyRnpRX2hVV1ZPX1QxOE9JTFBFdjN6SWRoNlM1eGQ4TXMyOUc5QVlVTFlpQkdicEdaVmRUOWhySUNHdzlraGtpSE9zNHNsTlJMN2dtVmo0MEFCR2lkdEpzQzF1cWpzdFU5ZnFxWkwyMmJRZXdwVkdaMnQtUGIxa1Q?oc=5",
+      "source": "The Star",
+      "date": "2027-01-02T16:07:30Z"
+     },
+     {
+      "title": "Bangladesh clashes leave nine dead, minister defends security forces",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTTY2Y0hIOFZYczBkeVJNX3JDUEVGX25Pc2Z3am9VcElNbUlMeWxsQ0pHZk5zSmVhT2gzZFd1Wms4ZzAzQUt0VGJaSG9UaWhHLVdPWG5tcnY1SFAzcXozSzhIcnlLUzdQckJ3aXA4dWNUZ2diVDlSdEsyakJUXzFxT3ByNmNCeTBWcGFIc3pjRmRZWUtwNVZ3eEZtNjZ1bGVfemIySFZiZGFORGV5bjI2RkNySXpNeGM?oc=5",
+      "source": "The Star",
+      "date": "2027-01-02T15:11:00Z"
+     },
+     {
+      "title": "Middle East conflict disrupts global air travel, airspace closures trigger flight cancellations",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONUwxMk9NNEZNR283dXVaVzBvX3l1YTZQRlZveWFLXzNXOXZnbVpiMGZaR1ZoOTU2cm5EQzhjSTY4dlRwRVk3OWxDSmZyTWJnQ0JpUFBGamZQejk4QnJ3MFRRMkJSLW9fdHVRcUhDNG1YWG0zQU4xMnpSQW5aNmU0NWtqb0o2TjZDLUdhNDA3OXVRZXFzaG5ZSFdCb0lfR29tQmVaSFBJcDFjWGtqWml3cXQxOXJDMFpjdU9YanFOUDBZbHB5WC1IN2pMS1g2cXBpaXpFTHl4Q04xNDRs?oc=5",
+      "source": "The Star",
+      "date": "2027-01-02T13:46:00Z"
+     },
+     {
+      "title": "Authors",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmc0d3MGNwNTBKdTZZMWFBME5BQTJ1WFVXWDA5UHpxWTdQMF9ObzAtdVhBYmNUX0ZEc1p4NThzQWJOOXczX1hoem5hbmFPbzhuclktV2lXNlN5MEtOWS1DMld3?oc=5",
+      "source": "The Star",
+      "date": "2027-01-02T12:49:57Z"
+     },
+     {
+      "title": "ESG Issue: View Issue",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5WmxkSU5rV296WHVTNTRxWm4xa3k4SVh6ZC1jaTF6SFRteEJZVVd0SUNnVHk3aWVzZUxYeDJYYzI3aUt4c3NHXy1BLWluQ1JDS2pQSHpPbTNrQVYxZkdKVEJn?oc=5",
+      "source": "The Star",
+      "date": "2027-01-02T12:46:34Z"
+     }
+    ]
+   }
+  ]
+ }
+}

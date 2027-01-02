@@ -1,0 +1,81 @@
+{
+ "id": "intel-news",
+ "title": "Intel Stock News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "6c2a1ac6c5ed",
+ "attempted": "2027-01-02T17:04:53Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:04:53Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekkwR2pXNTByWk5UVE4xelJiU0RRM29meUg3bHpYeWdsWVo0dXQ0WVpQcktsaXNZQ2RobVJMMDNPbmpxRXg4dHE0TWhIajE2NzdkQUVGa1lNdWd5YVZvYm5WaWduRk1scmF2d296NFhOR09QVkZLOUxFcTExMTZMSXBDV21wUnVnYTM1OTNLMlRhcURMcUwxdWQ1TDNIUENueGRaaVVvOUVhUW14OTBKcmtQNG5ScXB2Z21FTlI4QjlmQU5XbXpEQ214MUNBZHR5QTZMblMxdTVGYWY5QkFWXzFTb3JFUFBzY0RpSDctSVB5Zw?oc=5",
+      "source": "Stocktwits",
+      "date": "2027-01-01T17:38:11Z"
+     },
+     {
+      "title": "Nasdaq 100 Futures Dip On Weak Intel, Amazon Earnings With Bloated Capex Worries Weighing On Sentiment — AMZN, INTC, SBUX, PLTR, ASTS In Focus",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSU9vcjhnQnYyT1Q1ZjZZS3ZOWk5hdl80Z21mMnFSSkUtZXJ1bVlseHVXUzRSb3N4OGxvMnAya2FGU0tOTkI1ZkRVX2pGT0Y3aDdsMVZFY1lZUEQ1cUtsc0U5NC1JSXNrNGNPejI3Y3k4TUl2YkNkWGh2eHhGeUNUZEY0d19Yc09nVWMtYjFXN2JSN1JRTlFFOGNDOFN0Vkt1RzF6NWVURkZCSE81d0dYYnR4dDQ4SEp0ZlVtM2ZjSWhtSl9xcUVUbDZIM2hCRmRuenFhMzdCZXBKX1pZbmRKVjhmMm5kMGlYS1BoVTdzamJfX3BBMU0wOHo4YnZQSHBxUVFmdlFGcGhsUEp5S1RQRTl5RFlleXVGQ0dOVlFqQzlUTENfV0E?oc=5",
+      "source": "Stocktwits",
+      "date": "2027-01-01T17:14:07Z"
+     },
+     {
+      "title": "Intel Is Down 61% From Its June High. What Will It Take to Get Back to $140?",
+      "url": "https://www.tikr.com/blog/intel-is-down-61-from-its-june-high-what-will-it-take-to-get-back-to-140?ref=yahoofinance&tlnk=yf-270101-6wr6wjj7&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2027-01-01T15:38:05Z"
+     },
+     {
+      "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+      "url": "https://247wallst.com/investing/2027/01/01/intels-ceo-admitted-cutting-edge-chips-are-increasingly-expensive-which-is-why-i-cant-stop-buying-asml/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2027-01-01T15:35:54Z"
+     },
+     {
+      "title": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit - Hagens Berman",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1JTeTdDd0pEc1JRdUJINDY0TUw2WW8yeENxRzNJZ3dkcTBONHBjYjQzMXFlVDRaZ0Ixb0lrdUk5a3BqRzEzbWZQcEMyX2M1WmJqbzdpQkFJWjRuSVRQMTVyTkZpY2lCVk1Nc2J0Ym16T2J3bENmcXdnV1gzWDlROFZNc1VXQ3k4UlVSclNKcXZfTThwME5nX1pWNUQ3Z0NXY0JYNnNmZEo0dGJxc0ZsdFhFeW4wUlE3dW5MRHFlQWpZQXBzT2NHa0JwVkVXOHUyeDZHbTJ3?oc=5",
+      "source": "PR Newswire",
+      "date": "2027-01-01T15:00:00Z"
+     },
+     {
+      "title": "INTC Stock Quote Price and Forecast",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lWkZjY0djMFFwSUlhcXJYVkRXQlptNHppd1R5NFlzSm9UckZacWJERUZpdWw5WlViaENhblBac0hQZ3BNdmZUZ1VONmU1dHp2?oc=5",
+      "source": "CNN",
+      "date": "2027-01-01T12:56:14Z"
+     },
+     {
+      "title": "Intel appoints new chief accounting officer with $6 million in bonuses and stock awards",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yVHU0WmFNVGI2YWNzY1ZLR0k3dExOTnlzQmJsU0c2UC1jOHNkZDlWOFBLUm5QRk1jUTltV1BkZHNhZ0VSbVlaRnVBWHpZN2xPWDVFWjBlb2w4a0RuSnVxYnJBcndLdXM?oc=5",
+      "source": "CTech by Calcalist",
+      "date": "2027-01-01T10:17:00Z"
+     },
+     {
+      "title": "INTC Stock Heads For Worst Day In Over 2 Years: ‘Strong Beat’ Fails To Offset Weak Q4 Outlook, Analyst Downgrades",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZGZGdWFBNlZ1OHIycUs5bzRrQzBVSzZldUdpZDBlM2kyV0lFRHoxMFNZbVJram9Vb2t6Y1JQNXA5SkNUYy1MQnVsRk1kLWdqd3k0WG5QcUFjYTdRUHRFMWJvbFY5akZ5YlRaTExoejFURWxLRGQwTkpaRUVKNlg1dWxxNG9QdldJREtIaUF2V0Z2S2ZZN0o5OFRBTHBVckVZdGRZcFlQV3ByVjJPTHZEdk9henh1Um9qYmpIMHBvdERhYzViNGJZZ2c2VzEwbVZxTm4yb0tFNGI1MVZrejV5d29nalZFbTZQMWI5ZEVEQlJ6d0dVRTNuYmowQXhvczNkRmt0ZHJXMXVabUNlbkVYX1cteVdyRUVUeS1BTjZXcDVUdw?oc=5",
+      "source": "Stocktwits",
+      "date": "2027-01-01T08:34:55Z"
+     },
+     {
+      "title": "Intel (INTC) Stock Forum and Discussion",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lQmROWEVfb09FbHFTZk9ha2lfb3JyTjdrd3M1SnpfWnh5ZW5DUUViSlRSa2NzQV9aT1N4eFpRaFhaWnltUGN4WllLaXl5RjNSS1ZKc25xM3d1dw?oc=5",
+      "source": "Moomoo",
+      "date": "2027-01-01T07:40:26Z"
+     },
+     {
+      "title": "INTC Stock Slips Overnight: AMD Reaffirms TSMC Ties Amid Intel Foundry Buzz — But Keeps Supplier Options Open",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV3VoelFxVjV5a1hUaVo0bFhIYU1KS0hNQ0FkNWtQSUNuQ2dLSmkxa3RoRkZUejZLN2RUTFlPZHZJMHRORWdqbjBUVTVCdm1xWkZGc1lzR1Rrd0RsbFAwbXVUWDMyb0J5Q2JQUVpXbWU3QklaS3pJS1NRVFIxdmJzMTdRYzVnaExXSFg4a0QzQkhTVzdoS2tBdE0taUh2d1BzTVZaM2UwTFM1OTNkRndsd1RQUDhKTDh4YnJMRWxISnBIZ1htODhtU3YzeDI0QU1RNHNubXNB?oc=5",
+      "source": "Stocktwits",
+      "date": "2027-01-01T07:27:45Z"
+     }
+    ]
+   }
+  ]
+ }
+}

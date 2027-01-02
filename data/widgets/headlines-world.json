@@ -1,0 +1,226 @@
+{
+ "id": "headlines-world",
+ "title": "Headlines · U.S. & World",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "787a9f02bd38",
+ "attempted": "2027-01-02T17:04:53Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:04:53Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "CNN",
+    "items": [
+     {
+      "title": "Waltz says only Trump can decide when US war with Iran is won",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52WDh4NERQeExseTRGdTN5eHRTQ003YzdPZHl5MHZZTEpmSGxJdWRlcVRSYXExcFR6ZHVCbHlfaHZoNV9oOFdaR0ZjdGFzT3NDX3BwMXNJSVNfMnF3U2hhRkZEalRVQ21jMlZmUTZySzE0ZWVXSWZ0aFk4cHFyVUE?oc=5",
+      "source": "CNN",
+      "date": "2027-01-02T16:46:00Z"
+     },
+     {
+      "title": "Director of national intelligence says biological, chemical weapons ‘within reach’ for Iran",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWlNQnRybkZXMU5paEdORHdtTmQ0cUpGX2thZF9iQnRaaW1PTXh2RXR4RGUxX2d3MEdtWTVtTXBYbU44QzZYLU1mSHVKVFoyRFlZZEJXOERqVENURlJiUnhyUHJnZ01XVVdaZnVYYk5QWlZ2QmZVdi1sZy1XMWhnVTRyTVFGWWxMLU4zUWMwbXBfUlFCcWg4QXlCd1NzUDJSZnRKYkY5VFpOTUdCZVYtaVdqaEhSODZnd3dsR1UyTV9rWk41WVZoNm1CUmtpYmdoTzF1YVBDNkxXbTQ?oc=5",
+      "source": "CNN",
+      "date": "2027-01-02T16:35:00Z"
+     },
+     {
+      "title": "Varios pasajeros resultan heridos tras emergencia de un vuelo de JetBlue en el aeropuerto de Fort Lauderdale",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdW9WSUtHQkh0REIwMVNPek5mMUF6cVh5Z2xUZmxKNUZOSmZyS3hMNGdaWFZSSlJIa1llQ21GUDdKT2tIOEd4ODNaWndVazM4TDFrdTFmUVVPZUhHVmdMRnNFdlhyR0QwUFA5OE04WWE3Q0VFbW96Z3dTYzJwSFp1Mk5vS3ZQcXdabnUzYWV5Vkc?oc=5",
+      "source": "CNN",
+      "date": "2027-01-02T16:24:00Z"
+     },
+     {
+      "title": "Trump’s defense of renewed strikes on Iran: ‘They want to embarrass us’",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYVE3RlAtQjBOcnk1d3VTdlFCVlR3MzM4aXVHTmdTcHNSQ0w0cUV6Z1l1N0lnRjliMGhFT1NOTUpuTHBQakVjaVNVQVkyWFJLZkdkdFk1MEd2OVI0SjU4OHBNUWY2YVJ0bG5qaVF0aHd4ZUt2Zi00V0hyVW9NVHdKMzMzSWNwb0xybWJIYXEwZnNKUDVTWnl2dnI1dThKbF9jekJfYWhVMFhhSVVHSEttNDRvbUk2VDlKY3JIM21NWQ?oc=5",
+      "source": "CNN",
+      "date": "2027-01-02T16:19:00Z"
+     },
+     {
+      "title": "This is the productivity planner I used to be more organized this year",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3MDZCY1g1WUttY3NjamFfYjE1aUlaNWx0anVVRW1IcnhfcU9wWWtDRHF1Z1BUZXE3TnBxRjJSVWtaNzVxQmx3dmhVQmRaQlhlN1VzQUNpM1lTLVNoR2dLZVQ5S1V6YXJ5Y1poRXotZndBZHUwa1pveXhR?oc=5",
+      "source": "CNN",
+      "date": "2027-01-02T16:01:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Underrated and Overlooked: 10 Hidden-Gem Movies of 2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVW92VW5iZzl0bzdjLVJobE9Cc3BIMzBlRnlyUkRQOWFEd2dMMHJxNUVBbC1ySTRhbl9NRlBvcjFzZTNNaW5sZngwU1EtUHhPNlNFZGpDUDBVaVRoNFQydmNjQ0NrNlNGT3FMM2g5SjkxY3BwRUlMYXZQQjFkYmltOTNPY3NIc05PNzdNTjdhcGFhQXZVTnJrRHh6dWM1eUVaN1FN?oc=5",
+      "source": "WSJ",
+      "date": "2027-01-02T16:57:06Z"
+     },
+     {
+      "title": "Gen. Caine Says More Than 1,000 Targets Were Hit In First Few Hours",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeEpwMktYVjZZLU9ESDNTS1ZMamx2R0QyRjQwbVNRXzNYc1M5MHNjdG1PeDRCb0N5VE41SFJuQmtZaDItR1FtZzd5Z0RycjF0b1ZOSzllZkNLUHpuZGR4X3BnS0VsLXpJQlZnbEN1M3p6ME1Cc1BDTkFGREg4cG5HcU40aXFUTXR4ZWpYSUVkakR0NGZlcGRlZTUxTjVMMW16NTBLalZMNkpVeWVvOVpmMlBQYnZBRDAzMnNTLTE3M0puYld1bzBJ?oc=5",
+      "source": "WSJ",
+      "date": "2027-01-02T16:03:42Z"
+     },
+     {
+      "title": "Opinion | Why Colombia Sees Cuba Clearly",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2duRDlidlVCQjhoTzhUc2E3Sk1ZX0V2ZHI5aUdFc1Z2ZUhfUlZkclNIdm83bjlrUkFCc3VWbXFjZ1hzNkdfd2tUR0M0RlZIN0VXc0NIWVVndTdpREdZYXRYbjhDMkxpbV90a01ocWkxMnZWY0EzNU9mRFF2ZG1tS0Z0V2I4M2M?oc=5",
+      "source": "WSJ",
+      "date": "2027-01-02T16:03:06Z"
+     },
+     {
+      "title": "Trump Says Democrats Give Iran Hope",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTdRSGVZVU9lZ0hNamVsY0FidnM0Z09XbHlnX3ZjWmU1MTY2SDREMldDd0NnemdaV2FKQjRNTjF5YlRsUV9fSTltRUs2TWlMUl9feGh6elN5RVlUWUlQSzJJSTVQSVNQbjB2cU9WcTNXUFN0bEdHNXlFUmh5ZnBJSHJzaXdBTEhoTGRpQm5pNXlDS2piMjBrSzU0VkJMMTQ?oc=5",
+      "source": "WSJ",
+      "date": "2027-01-02T16:02:31Z"
+     },
+     {
+      "title": "Democrats’ First Targets as They Take Charge: Wars, Healthcare and Trump",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVBVeW5lQ1pPWXpURmRsU0RMM2hFN1ZXN3hMOVRuTWhLMXBabUV5T0g3Yl90UFdEczE5LWtwV1J5dFRiSkxJVlYyVWFjd1BPM2lKTVd3eTVoWmtRa2dPTWgySFhpUnotaFc4QUt4Q0Z4bnMwQ3lCb0RxNV9SbEdGUUdMM2NnU29ObjhScVpxdGVjUl92TWZjblVyWkNPZFFVVVZhV3cwRm9iNWpyTDVkSWFvU1M?oc=5",
+      "source": "WSJ",
+      "date": "2027-01-02T16:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "Fox News",
+    "items": [
+     {
+      "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+      "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+      "source": "Fox News",
+      "date": "2027-01-02T17:01:14Z"
+     },
+     {
+      "title": "Bears rookie goes from being hospitalized with kidney injury to getting engaged during one wild week",
+      "url": "https://www.foxnews.com/outkick-sports/bears-rookie-hospitalized-kidney-injury-getting-engaged-wild-week",
+      "source": "Fox News",
+      "date": "2027-01-02T16:42:27Z"
+     },
+     {
+      "title": "Trump unleashes fury on Iranian regime in assault he says dwarfed Epic Fury’s opening strikes",
+      "url": "https://www.foxnews.com/politics/trump-unleashes-fury-iranian-regime-assault-he-says-dwarfed-epic-furys-opening-strikes",
+      "source": "Fox News",
+      "date": "2027-01-02T16:41:52Z"
+     },
+     {
+      "title": "College football has reached the absolute dumbest part of its season, and fans are rightfully furious",
+      "url": "https://www.foxnews.com/outkick-sports/college-football-reached-absolute-dumbest-part-season-fans-rightfully-furious",
+      "source": "Fox News",
+      "date": "2027-01-02T16:31:21Z"
+     },
+     {
+      "title": "Forgotten 1960s pickled side dish once had a place on American dinner tables",
+      "url": "https://www.foxnews.com/food-drink/forgotten-1960s-pickled-side-dish-once-had-place-american-dinner-tables",
+      "source": "Fox News",
+      "date": "2027-01-02T16:03:21Z"
+     }
+    ]
+   },
+   {
+    "label": "New York Times",
+    "items": [
+     {
+      "title": "Angry Retirees, Empty Classrooms and the Future of Low Birthrates",
+      "url": "https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html",
+      "source": "NYT",
+      "date": "2027-01-02T14:47:22Z"
+     },
+     {
+      "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "source": "NYT",
+      "date": "2027-01-02T14:03:39Z"
+     },
+     {
+      "title": "Return to War",
+      "url": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+      "source": "NYT",
+      "date": "2027-01-02T11:38:20Z"
+     },
+     {
+      "title": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+      "url": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+      "source": "NYT",
+      "date": "2027-01-02T10:01:30Z"
+     },
+     {
+      "title": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+      "url": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+      "source": "NYT",
+      "date": "2027-01-02T10:01:20Z"
+     }
+    ]
+   },
+   {
+    "label": "Reuters",
+    "items": [
+     {
+      "title": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "source": "Reuters",
+      "date": "2027-01-02T16:58:29Z"
+     },
+     {
+      "title": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+      "source": "Reuters",
+      "date": "2027-01-02T16:17:43Z"
+     },
+     {
+      "title": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXg4U3RReURVMjF1US1ENFRCcHJydlp5M04tQXEyMGNCbUJKWVpveXRnb3AzWTVGRERDYVV3cUZLbmpVX09zTTRET3NlbndfamlFWXR2WThXUVVpR2ZJZDg0OEt0M01CZkdPQ3kzQkNSTExsdU5Ma3JOZHFMM2piZkF4eG1yWkxtUzk0VlRHemZZV00tUDZkTzgyeXB0X0xIYXJlWmVjVlVGZWZVNEtXbFhSR1lQVUZEaW40Ti1ZcGpuQ0szOTVVMGZ5ZERtUHV5RGpSRlRrN20?oc=5",
+      "source": "Reuters",
+      "date": "2027-01-02T16:05:11Z"
+     },
+     {
+      "title": "Tesla outstrips delivery estimates as European recovery drives growth",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2VaaVVhb2NYOUdGYVhGYkJrVTFEaEtnVVhqRG4wN3FYYmMwUWMxNTZkQXNqaW1vLXd6LXlFaEJYVE5uV3dlY3IwVUdPcVBoYVByTTdKT3haNW5sZFVHOGotSnJhVmcwanFoNFpHbHRqTDNvclA0SkJ2NzhQYUllQkdOVlFhdXRSZGxNeloyZjFKcERKTm8tb0xtQ09rbzhP?oc=5",
+      "source": "Reuters",
+      "date": "2027-01-02T15:43:48Z"
+     },
+     {
+      "title": "BYD posts weakest sales growth in six years as competition intensifies",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
+      "source": "Reuters",
+      "date": "2027-01-02T15:37:33Z"
+     }
+    ]
+   },
+   {
+    "label": "BBC",
+    "items": [
+     {
+      "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2027-01-02T16:55:06Z"
+     },
+     {
+      "title": "New year but same defensive issues for Man Utd",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2027-01-02T16:45:54Z"
+     },
+     {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2027-01-02T16:21:30Z"
+     },
+     {
+      "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2027-01-02T16:03:14Z"
+     },
+     {
+      "title": "Brook is not scared of high pace, says Root",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "date": "2027-01-02T15:47:06Z"
+     }
+    ]
+   }
+  ]
+ }
+}

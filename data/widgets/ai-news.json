@@ -1,0 +1,105 @@
+{
+ "id": "ai-news",
+ "title": "AI News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "c6b27c760785",
+ "attempted": "2027-01-02T17:04:55Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:04:55Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Short Sellers Piled Into Anthropic Stock Before Its $44 Billion Jan. 5 Unlock",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGh0WjAtSUJwRWVObm8zSXV0WVZXTlZsSG1DZlFhZlRPc1JTRE1LSXo1YzVXTmRSOGdVOGhYeVhUMTN0YTJ6N085Z21PNld1T01BWFZxSmNGOEdfOEVqeFFtWXZXYV9WYkM0TUpiVU94YkY3c2F5STAtTkRGelE0aUIzb0ZULUg0Ui1CeUNxLTBVc1J3UHRKSHpFdmNxOVRCV2c?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2027-01-02T16:27:04Z"
+     },
+     {
+      "title": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUVVTUm5DY0FXWWlqX3NBM1JYSFZoWjZIVUFIbmJEVnk3M042bmJVTllTb2hVYXBCTmtlc1JJdXNtWXVHVU1kY3FkMXVZbnk4Q1BvZncwZU14RjR0alV2b1JXUlZ1M3JaamhmSHd6OW1NSWlpUTVWZV9ZLUZ1dVR3WFVLcW41bVk4NW53cDN4WXg3ajhEQ0tKWWdhcUlxeGhSaUNJRTV4akVnRmFVTkVVdGZrdklJblF4M1FGYVZ5MVN4N0kwMEVodk9oMUFXcU1ybVp5Q1hZSUZZV2lUNmVDNnFRaHNHRzlaSDF1RTVmQjNXMWhmREFUUg?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2027-01-02T14:00:00Z"
+     },
+     {
+      "title": "Open-Source AI Won't Win on Economics but Sets the 'Pace' for Anthropic and OpenAI, Says Daniel Newman, Calls Frontier Labs 'Arsonists' and 'Fire Department'",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaUFlZnd3ZkNkYkNtbGszUTBOWWIzMDdVWmc1anp2Q3QydFRiWG5XanBrN1FpSHdYTUpBLVI1bVpMLWx0Mjl5Sjk1VkY2N1l5eVJvcXp0NGxORUtlRkt3UER0X3ZWMWpEb1d2X1VtX1o3ZkxqZHhGZXdqYWR3b09UeHcwbE1GaDcxd0lROG9UV0c?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2027-01-02T11:45:05Z"
+     },
+     {
+      "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ2JON2tFY3dTUjhNRWNHMkIwN2t1MUlMOFdoOTVJSEdrZXFaRU0tQ0h6dU1pT2t6X0ZJMEh2RngtakJSN3ZhNjB1QjF2UTBUVXE2ak5oaURjNE1rSk1qb1V2WkRhUUY3LURUUl9IZEF5LUE0QkYzQm1BTHBDMlZ3Zkp0VDZsRVYxTl9SZUc0NEhENExZN1hFcA?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2027-01-02T09:05:02Z"
+     },
+     {
+      "title": "AI Companies Face Backlash Over Mishandling of User Data",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5",
+      "source": "WSJ",
+      "date": "2027-01-02T04:22:00Z"
+     },
+     {
+      "title": "Anthropic's data scandal grows as more tracking tools surface",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
+      "source": "Axios",
+      "date": "2027-01-02T03:39:31Z"
+     },
+     {
+      "title": "Anthropic Says It Mistakenly Shared User Data with Vendor",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWpJUGRmMWR1ZG9RU0FGVkRTT2F4V056ZlhadXNiaVQxeHJfbXdwd3FHU2I1Qmw3ZWVOcXBYWENKUzVLeXRtX2Y2S3ZKakgtOHFPbXVLVU1rOEI3OWk2T3B2M0hWV3RIR0wxendsOWh1VlFfbUFkSno4WUw4M19ZX1U5MHZEcGNIWVZFdUNiZU9EMWFM?oc=5",
+      "source": "The Information",
+      "date": "2027-01-02T00:01:00Z"
+     },
+     {
+      "title": "Anthropic Hides Device Scanner In Claude Desktop",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDZKRGJKSnVqTlgzSVZGQTJNamI5TW4wamZocDl0dUxBb3RtTUxHMDdlRHBCY3FnZmlnWlpYX1VTSEN1ejMxNkxRcWgyTFU0YktJaDlrRFlUZGwyYTcwVnMyOVFaYVdjaTQ1WmRoNWJTMGdiZUdXMUNTRXRTNWx2al9ONW9mQWtpQ3ZLLS1uMnRmaVdFQ29MUjAzU1NnYlE5c1E?oc=5",
+      "source": "Forbes",
+      "date": "2027-01-01T23:30:42Z"
+     },
+     {
+      "title": "New 2027 laws in New York address artificial intelligence, social media, insurance and more",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg?oc=5",
+      "source": "CBS News",
+      "date": "2027-01-01T22:43:00Z"
+     },
+     {
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnpTZXl0cjdEUEhBajlLSXJ5SWxSS1NCQ0FmWEZzQU0yZUpabld1QjFsckdMM2hzWkFIS0p0cjFMUmJzNXlDMm9yRlNtMTU4WEF0aUxNWUdCbzRnRU9xYkNhdHI4N3ozSElxekJSc19KZV9RN0lLTWdVQ2t3MzJSVWx0Ui1tSExQZUpJZ1Rn?oc=5",
+      "source": "Fortune",
+      "date": "2027-01-01T22:37:00Z"
+     },
+     {
+      "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5",
+      "source": "Engadget",
+      "date": "2027-01-01T22:36:00Z"
+     },
+     {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "date": "2027-01-01T21:08:31Z"
+     },
+     {
+      "title": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWpYRXdiemRhNi1lMjBROERCdzVrTWtOUEl6ZDZfTmVMOE1pTTRESWIyaE9zVExFM3c3b0d2T056SGVZelFZbDk2SE9iUUZ2bkJvRzlNMEJWa1FBLTY2WGJuUFhQRlA2SWlHMlFzZnZxc3ZGRERMdzAyYkVtNXJYUUw5UF93LURwZHVlalhyMmZBbTVEeXctc1lkWTlDS1U?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2027-01-01T21:07:22Z"
+     },
+     {
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5",
+      "source": "Bloomberg",
+      "date": "2027-01-01T20:12:38Z"
+     }
+    ]
+   }
+  ]
+ }
+}

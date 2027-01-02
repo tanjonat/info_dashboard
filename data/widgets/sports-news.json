@@ -1,0 +1,161 @@
+{
+ "id": "sports-news",
+ "title": "Sports · Game Results",
+ "type": "espn_news",
+ "view": "list",
+ "config_hash": "170a4d8a1c95",
+ "attempted": "2027-01-02T17:04:58Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:04:58Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "NBA",
+    "items": [
+     {
+      "title": "Brown scores 30 and James gets another triple-double as the 76ers beat the Bucks 113-101",
+      "url": "https://www.espn.com/nba/recap?gameId=401910238",
+      "source": "ESPN",
+      "date": "2027-01-02T06:09:32Z"
+     },
+     {
+      "title": "Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win",
+      "url": "https://www.espn.com/nba/recap?gameId=401910240",
+      "source": "ESPN",
+      "date": "2027-01-02T05:35:33Z"
+     },
+     {
+      "title": "Mavericks reserves notch a 114-104 win over the Rockets despite missing all 5 usual starters",
+      "url": "https://www.espn.com/nba/recap?gameId=401910239",
+      "source": "ESPN",
+      "date": "2027-01-02T04:07:32Z"
+     },
+     {
+      "title": "Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak",
+      "url": "https://www.espn.com/nba/recap?gameId=401910237",
+      "source": "ESPN",
+      "date": "2027-01-02T03:47:32Z"
+     },
+     {
+      "title": "Daniss Jenkins leads balanced scoring for Pistons in 119-104 win over Magic",
+      "url": "https://www.espn.com/nba/recap?gameId=401910236",
+      "source": "ESPN",
+      "date": "2027-01-02T03:26:32Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Football",
+    "items": [
+     {
+      "title": "Stockton throws 2 touchdown passes as top seed Georgia rolls past BYU 31-15 in Peach quarterfinal",
+      "url": "https://www.espn.com/ncf/recap?gameId=401874342",
+      "source": "ESPN",
+      "date": "2027-01-02T02:17:32Z"
+     }
+    ]
+   },
+   {
+    "label": "NCAA Basketball",
+    "items": [
+     {
+      "title": "Wucherpfennig's 16 lead Fairfield over Rider 87-67",
+      "url": "https://www.espn.com/ncb/recap?gameId=401924768",
+      "source": "ESPN",
+      "date": "2027-01-02T02:28:35Z"
+     },
+     {
+      "title": "Domon scores 41 as Murray State downs Drake 88-67",
+      "url": "https://www.espn.com/ncb/recap?gameId=401922526",
+      "source": "ESPN",
+      "date": "2027-01-02T00:48:36Z"
+     },
+     {
+      "title": "Ruffolo's 33 lead Charleston Southern past Longwood 75-71",
+      "url": "https://www.espn.com/ncb/recap?gameId=401924031",
+      "source": "ESPN",
+      "date": "2027-01-02T00:48:34Z"
+     },
+     {
+      "title": "Neugebauer scores 14 in Belmont's 78-66 win against UIC",
+      "url": "https://www.espn.com/ncb/recap?gameId=401922527",
+      "source": "ESPN",
+      "date": "2027-01-02T00:48:32Z"
+     },
+     {
+      "title": "Robinson scores 23 as Radford takes down Presbyterian 77-69",
+      "url": "https://www.espn.com/ncb/recap?gameId=401924033",
+      "source": "ESPN",
+      "date": "2027-01-02T00:03:32Z"
+     }
+    ]
+   },
+   {
+    "label": "Soccer · Clubs",
+    "items": [
+     {
+      "title": "Alexis Mac Allister, Trey Nyoni spare Liverpool blushes vs Coventry after Alisson error",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879181",
+      "source": "ESPN",
+      "date": "2027-01-02T17:02:23Z"
+     },
+     {
+      "title": "Martin Ødegaard nets double as Arsenal grind past Ipswich, extend title lead",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879185",
+      "source": "ESPN",
+      "date": "2027-01-02T16:58:50Z"
+     },
+     {
+      "title": "Brighton up to second after hitting four to see off Man United",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878728",
+      "source": "ESPN",
+      "date": "2027-01-02T14:36:49Z"
+     },
+     {
+      "title": "Calvert-Lewin scores against former club as Leeds brush past Everton, go 4th",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879182",
+      "source": "ESPN",
+      "date": "2027-01-01T22:14:30Z"
+     }
+    ]
+   },
+   {
+    "label": "NHL",
+    "items": [
+     {
+      "title": "Quinn Hughes scores twice and adds an assist to power the Wild past the Penguins 5-2",
+      "url": "https://www.espn.com/nhl/recap?gameId=401893046",
+      "source": "ESPN",
+      "date": "2027-01-02T02:14:33Z"
+     },
+     {
+      "title": "Macklin Celebrini’s point streak ends as Flyers top Sharks 2-1 to stop 3-game slide",
+      "url": "https://www.espn.com/nhl/recap?gameId=401893045",
+      "source": "ESPN",
+      "date": "2027-01-02T00:08:33Z"
+     },
+     {
+      "title": "Ducks rally with 3 straight goals in 3-1 win over Devils",
+      "url": "https://www.espn.com/nhl/recap?gameId=401893044",
+      "source": "ESPN",
+      "date": "2027-01-02T00:01:42Z"
+     },
+     {
+      "title": "Oliver Moore and Drew Commesso help the Blackhawks beat the Bruins 3-2",
+      "url": "https://www.espn.com/nhl/recap?gameId=401893043",
+      "source": "ESPN",
+      "date": "2027-01-01T23:30:32Z"
+     },
+     {
+      "title": "Stamkos gets shootout winner as Predators defeat Panthers 4-3",
+      "url": "https://www.espn.com/nhl/recap?gameId=401893042",
+      "source": "ESPN",
+      "date": "2027-01-01T22:29:33Z"
+     }
+    ]
+   }
+  ]
+ }
+}

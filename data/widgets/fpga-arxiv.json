@@ -1,0 +1,91 @@
+{
+ "id": "fpga-arxiv",
+ "title": "FPGA / ASIC Preprints · arXiv",
+ "type": "arxiv",
+ "view": "list",
+ "config_hash": "0582f65419a0",
+ "attempted": "2027-01-02T17:05:01Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:05:01Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "Zhima Lake: A Configurable Out-of-Order LoongArch Processor Family with SMT for FPGAs",
+      "url": "https://arxiv.org/abs/2612.51023v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-31T18:04:28Z",
+      "meta": "Junfeng Lu"
+     },
+     {
+      "title": "AQSpike: Efficient FPGA Hardware Generation for Spiking Neural Networks",
+      "url": "https://arxiv.org/abs/2612.50180v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-31T10:16:19Z",
+      "meta": "Chang Sun, Maria Spiropulu, Qibin Liu et al."
+     },
+     {
+      "title": "A Full-Duplex USB 3.2 Gen $2\\times 1$ Device Controller Using a Kintex-7 GTX Transceiver",
+      "url": "https://arxiv.org/abs/2612.47645v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-30T03:11:01Z",
+      "meta": "Zhe Ning, Yunhua Sun"
+     },
+     {
+      "title": "Precision-Aware Training of Binary-Weight Classifiers on Coupled-Oscillator Ising Chips",
+      "url": "https://arxiv.org/abs/2612.47238v1",
+      "source": "arXiv cs.ET",
+      "date": "2026-12-29T19:01:21Z",
+      "meta": "Ruihong Yin, Chris H. Kim"
+     },
+     {
+      "title": "Resolution Is Not Accuracy in Direct-Bit-Controlled CORDIC Rotators",
+      "url": "https://arxiv.org/abs/2612.45688v1",
+      "source": "arXiv eess.SP",
+      "date": "2026-12-28T23:56:30Z",
+      "meta": "Mohd Tasleem Khan"
+     },
+     {
+      "title": "Minimum-FIFO Scheduling and Shared Twiddle Generation in MDC NTTs",
+      "url": "https://arxiv.org/abs/2612.45286v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-28T18:10:47Z",
+      "meta": "Yunjie Li, Jianfei Wang, Chen Yang"
+     },
+     {
+      "title": "SliceForge: ILP-Based Slice-Granular Multiplier Synthesis for FPGAs",
+      "url": "https://arxiv.org/abs/2612.44618v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-28T10:38:34Z",
+      "meta": "Shangshang Yao, Ruoxi Wang, Kunlong Li et al."
+     },
+     {
+      "title": "SWiFi: An Open-Source Wi-Fi 8 System Compiled with Siderix",
+      "url": "https://arxiv.org/abs/2612.44380v1",
+      "source": "arXiv cs.NI",
+      "date": "2026-12-28T07:13:30Z",
+      "meta": "Wuqiong Zhao, Xinyu Zhang"
+     },
+     {
+      "title": "Online Logical-Ambiguity Estimation and Postselection for Fault-Tolerant Quantum Computing",
+      "url": "https://arxiv.org/abs/2612.43791v1",
+      "source": "arXiv quant-ph",
+      "date": "2026-12-27T16:56:32Z",
+      "meta": "Jubo Xu, Zhenyu Cai, Hongxiang Fan"
+     },
+     {
+      "title": "All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation",
+      "url": "https://arxiv.org/abs/2612.42684v1",
+      "source": "arXiv cs.AR",
+      "date": "2026-12-26T09:54:13Z",
+      "meta": "Yuanfeng Chen, Chengxin Liu, Yuanhang Gao et al."
+     }
+    ]
+   }
+  ]
+ }
+}

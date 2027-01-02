@@ -1,0 +1,129 @@
+{
+ "id": "research-news",
+ "title": "Research News · Nature, Science, IEEE & more",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "ea68e645ed49",
+ "attempted": "2027-01-02T17:05:00Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:05:00Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": "Nature",
+    "items": []
+   },
+   {
+    "label": "Science",
+    "items": [
+     {
+      "title": "NSF must pause closing social sciences unit, judge orders",
+      "url": "https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders",
+      "source": "Science News",
+      "date": "2026-12-30T03:15:00Z"
+     },
+     {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Science News",
+      "date": "2026-12-30T02:45:00Z"
+     },
+     {
+      "title": "Our best News photography of 2026",
+      "url": "https://www.science.org/content/article/our-best-news-photography-2026",
+      "source": "Science News",
+      "date": "2026-12-29T11:35:00Z"
+     },
+     {
+      "title": "Lab animals may have bad psychedelic trips that confound hallucinogen studies",
+      "url": "https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies",
+      "source": "Science News",
+      "date": "2026-12-29T01:27:00Z"
+     },
+     {
+      "title": "The most compelling Science News stories of 2026—as picked by our editors",
+      "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+      "source": "Science News",
+      "date": "2026-12-28T08:00:00Z"
+     }
+    ]
+   },
+   {
+    "label": "IEEE Spectrum",
+    "items": [
+     {
+      "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+      "url": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+      "source": "IEEE Spectrum",
+      "date": "2027-01-02T13:00:02Z"
+     },
+     {
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "source": "IEEE Spectrum",
+      "date": "2027-01-01T14:00:02Z"
+     },
+     {
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "url": "https://spectrum.ieee.org/computer-science-board-game",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-31T19:00:02Z"
+     },
+     {
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-31T14:00:03Z"
+     },
+     {
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-30T15:00:03Z"
+     }
+    ]
+   },
+   {
+    "label": "Nature Electronics",
+    "items": []
+   },
+   {
+    "label": "Cell & PNAS",
+    "items": [
+     {
+      "title": "Bioengineered algal lipids enriched in medium- and long-chain triglycerides, linoleate and sn-2 palmitate for human milk fat substitutes",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2635030123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "An underlying bistability sets amplitude and explains temperature compensation in the cyanobacterial circadian clock",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2617605123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2635738123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "Bacteriophage tailspike depolymerases function as exogenously derived opsonins",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2611568123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-24T08:00:00Z"
+     },
+     {
+      "title": "Fine-tuning of tetrapyrrole biosynthesis through the FRS5–FRS9–HEMC axis coordinates light-dependent growth and defense in plants",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2622301123?af=R",
+      "source": "PNAS",
+      "date": "2026-12-24T08:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}

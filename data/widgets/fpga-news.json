@@ -1,0 +1,81 @@
+{
+ "id": "fpga-news",
+ "title": "FPGA / ASIC Industry News",
+ "type": "rss",
+ "view": "list",
+ "config_hash": "1e3beee5f17d",
+ "attempted": "2027-01-02T17:05:01Z",
+ "status": "ok",
+ "updated": "2027-01-02T17:05:01Z",
+ "error": null,
+ "warnings": [],
+ "data": {
+  "groups": [
+   {
+    "label": null,
+    "items": [
+     {
+      "title": "FPGA evaluation kit facilitates exploring and developing",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbmlGc2xuMEtvVVlFLU9PMUZfRUtBUGdQd3RvX05qSkFmdElIT3ZhbmpFaE1jREs0V0tlbV95U242b1N1Qk1Ka01YZ0ZhWWpt?oc=5",
+      "source": "Electronic Products & Technology",
+      "date": "2027-01-02T12:44:15Z"
+     },
+     {
+      "title": "Review: EverDrive 64 Pro - the Best N64 Flash Cart Just Got Better, but Don't Get Rid of Your X7 Just Yet",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0JFLUE1emplbmVzM01BeGFGcWpCNFNiUzRXZk43bnBVamxEazA0Nl9CX0d4d190NGpLZ2l4NzNTSTByRkRWWF9pUkJnRG5oc2JDbVBXaVh6VVpoelhHWXpacW1mTGhxMFBXQ01RQ2dvcV9rcXJJZWdrV3lFQjUzN24xUTQtb1Z3UlpqVHBjSnNZeXV4dVNkd2hnbkdjTGxzb0lZMVo2UEFZVWRtX3hocTZSM1gxeThDQnY5R0ZsMVpIRFdCLWlnazg2NA?oc=5",
+      "source": "Time Extension",
+      "date": "2027-01-02T10:21:28Z"
+     },
+     {
+      "title": "Qualcomm (NASDAQ: QCOM) Splits Analysts As Export Risks Cloud A $9.5B Free Cash Flow Story",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaFJQNWFfOXVZNkxMMnlONmtVdHc1eUZSNTJSZkczWER2QzFCblRFV3FpMlRTU285OWkxLWttWnhhUXpUVDNObGdqMUJfdFNpX3lUN1dmSVgzVFRTdmdwOVZ2aWtra3c1c3VyNWtobWI5ckRMWUZPX2pzTDhZY3hGOVM3OXRrWVNBNUJPeFRhcEV3QU8xSFJ6ZWFUOWp3dUhRTE8tN1pxVjk3UzZ6MndrMTk2U3k5N2JEQndkUzNXb2c4VmQzMWthOVVIbWJFbTVk?oc=5",
+      "source": "Foreign Policy Journal",
+      "date": "2027-01-02T09:33:00Z"
+     },
+     {
+      "title": "SPITA Labs launches SPARC, a board that rewires itself in software",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYTVJNWdycy1NbHgyMGRyNk9jSnBDZnpxQVZWRF9KSnRsV1lsYWNSRXd0aklXRGdqaGVqemZxUkZNaDFFRVBtZjdDdlJCOEowOUtZb0xoMjloYXVoWWhlU3BidWF3a2tzUUllSnREajI2WmM4RUk5akp2Um1jZ0JzN0NFYkt6RWZsYWZwU0VGSXpGQllJdU5HdDFNR0VYY0l6?oc=5",
+      "source": "Dealroom",
+      "date": "2027-01-02T09:08:08Z"
+     },
+     {
+      "title": "Jason Zhu - Co-founder and CEO, Gowin Semiconductor",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1JakVSVWZIRmZmNTVqdnYwSDhDUTVxdHBsOTlqQmh1NHBGcFdPZUxxQUcwS2lUbGY3TGhONFdjRnRHYUU?oc=5",
+      "source": "yespress.io",
+      "date": "2027-01-01T23:49:19Z"
+     },
+     {
+      "title": "Lidless multichip delivers in mission-critical applications",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmR5UzNIX1NXLWFnZU4xNGtydEw5VnI5aHJoWUlnZjdhNTFKdGdTbFloVGR0bFFOdVRvb2ZRam5DTncycjhrb2RNa0lKMlZCMC1HR2pNSkwzUHhrTTJLblIxUUtEYnduRWFGaVJ1SzJCZ0ItYnJ5aThxVWlua2Z2MTBmcWVDMmtQSXpJNE5TY0gzQQ?oc=5",
+      "source": "Electronic Products & Technology",
+      "date": "2027-01-01T12:34:15Z"
+     },
+     {
+      "title": "US Air Force Seeks Quantum-Resistant Encryption Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIWmNYWkFkUmhXenJIQUo5R3I4dG1TeTZoR243ckhWMjRHVnk2TUlTS3R0dC1Xd3E3XzBaZ2cydGJ5YjF6X3lKbms4cl85Um51ZEFLcjhNUU4?oc=5",
+      "source": "Israel Defense",
+      "date": "2026-12-31T13:00:11Z"
+     },
+     {
+      "title": "Lattice Semiconductor (LSCC) Tests Its AI Narrative As Valuation Looks Full",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2FQSU5LcTdDcGRIRExzdXd1X0hjeW5nRS1KcmFZb2QyNjhqXzZqM1NYbm9mM2NnQU41UkhYNFA5Z3RpN1NXYWZwRVBvZ28wdUY5eHIwQU8tb3RHc1VVTXhmZS1KaWtHcmJtWm90VnFnV0dSTE0xbWZuQXZwSVljTzJwbzZwSE1fZ3BWZkpTcndrdFZLclpRc3owTXdCb3JHUV9uMjV1aHh4SExRcW5DeHdvWURVS0xIM0U5U1RJcHVFcUdINEtTZTVFRk1yUktEaTRUemtaN2tZNEJvTms0?oc=5",
+      "source": "Simply Wall St",
+      "date": "2026-12-31T11:08:14Z"
+     },
+     {
+      "title": "Photos",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVUdlaW13azVsU1Rad1VtTW01dVNBT3g0ZzVISzA2UnFBT0NoUDMwNlFIR1dQMzRBYUY4MEhUUlRkNnBOSmtHX09kLTExOFRHbDZaWWU0UEsyU21DVEtQWXFhMDg?oc=5",
+      "source": "University of Pennsylvania",
+      "date": "2026-12-31T05:09:53Z"
+     },
+     {
+      "title": "FPGA Tetris Does It All Without A CPU",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IX3BJbWwwTG9IVmtUVHZXZ2FTMVhuVGs3Y0hPRHIycVVKOW81TUNNTlJYbk5ENWttZ2hrYXVkandEeUUzaHhsTGtUN1k4SDN2S0lwa0xxc3g5ekcwRkt2WnI5VzlEbS1GdzVCR1ZOaVNMa2lMWC0xTDl3?oc=5",
+      "source": "Hackaday",
+      "date": "2026-12-31T00:00:00Z"
+     }
+    ]
+   }
+  ]
+ }
+}
